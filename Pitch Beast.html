@@ -1,0 +1,3871 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="PITCH BEAST" />
+  <meta name="theme-color" content="#111318" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%23111318%22/%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22176%22%20fill%3D%22%23183325%22/%3E%3Ctext%20x%3D%22256%22%20y%3D%22290%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%22140%22%20fill%3D%22%2386EFAC%22%3EPB%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%23111318%22/%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22176%22%20fill%3D%22%23183325%22/%3E%3Ctext%20x%3D%22256%22%20y%3D%22290%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%22140%22%20fill%3D%22%2386EFAC%22%3EPB%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22PITCH%20BEAST%20OS%20%5Cu2014%20Athletic%20%26%20Recovery%22%2C%20%22short_name%22%3A%20%22PITCH%20BEAST%22%2C%20%22start_url%22%3A%20%22./%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%23111318%22%2C%20%22theme_color%22%3A%20%22%23111318%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%253E%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520rx%253D%2522112%2522%2520fill%253D%2522%2523111318%2522/%253E%253Ccircle%2520cx%253D%2522256%2522%2520cy%253D%2522256%2522%2520r%253D%2522176%2522%2520fill%253D%2522%2523183325%2522/%253E%253Ctext%2520x%253D%2522256%2522%2520y%253D%2522290%2522%2520text-anchor%253D%2522middle%2522%2520font-family%253D%2522sans-serif%2522%2520font-weight%253D%2522800%2522%2520font-size%253D%2522140%2522%2520fill%253D%2522%252386EFAC%2522%253EPB%253C/text%253E%253C/svg%253E%22%2C%20%22sizes%22%3A%20%22512x512%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%7D" />
+  <title>PITCH BEAST OS — Athletic &amp; Recovery OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       GOOGLE PIXEL / MATERIAL YOU (MATERIAL 3) DESIGN TOKENS
+       ===================================================================== */
+    :root {
+      --bg: #111318;
+      --surface-1: #191C22;
+      --surface-2: #22262F;
+      --surface-3: #2B303B;
+      --hairline: rgba(255, 255, 255, 0.06);
+
+      --text: #E6E8EE;
+      --text-sub: #9AA0AD;
+      --text-muted: #6E7482;
+
+      /* Dynamic Material You Accent (Default: Full Program - Sage/Mint) */
+      --accent: #86EFAC;
+      --accent-soft: rgba(134, 239, 172, 0.14);
+      --accent-container: #183325;
+      --on-accent: #052E16;
+      --accent-text: #BBF7D0;
+
+      /* Semantic Tones */
+      --teal: #5EEAD4;
+      --teal-bg: rgba(94, 234, 212, 0.14);
+      --sky: #7DD3FC;
+      --sky-bg: rgba(125, 211, 252, 0.14);
+      --amber: #FDBA74;
+      --amber-bg: rgba(253, 186, 116, 0.14);
+      --rose: #FDA4AF;
+      --rose-bg: rgba(253, 164, 175, 0.14);
+      --mint: #86EFAC;
+      --mint-bg: rgba(134, 239, 172, 0.14);
+
+      --nav-height: 74px;
+      --ease-m3: cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    body[data-mode="full"] {
+      --accent: #86EFAC;
+      --accent-soft: rgba(134, 239, 172, 0.14);
+      --accent-container: #183325;
+      --on-accent: #052E16;
+      --accent-text: #BBF7D0;
+    }
+
+    body[data-mode="recovery"] {
+      --accent: #5EEAD4;
+      --accent-soft: rgba(94, 234, 212, 0.14);
+      --accent-container: #132E2E;
+      --on-accent: #042F2E;
+      --accent-text: #99F6E4;
+    }
+
+    body[data-mode="cardio"] {
+      --accent: #7DD3FC;
+      --accent-soft: rgba(125, 211, 252, 0.14);
+      --accent-container: #142A3A;
+      --on-accent: #082F49;
+      --accent-text: #BAE6FD;
+    }
+
+    body[data-mode="power"] {
+      --accent: #FDBA74;
+      --accent-soft: rgba(253, 186, 116, 0.14);
+      --accent-container: #352315;
+      --on-accent: #431407;
+      --accent-text: #FED7AA;
+    }
+
+    body[data-mode="mobility"] {
+      --accent: #FDA4AF;
+      --accent-soft: rgba(253, 164, 175, 0.14);
+      --accent-container: #351922;
+      --on-accent: #4C0519;
+      --accent-text: #FECDD3;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.5;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    body {
+      padding-bottom: calc(var(--nav-height) + 96px);
+    }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =====================================================================
+       MINIMAL STICKY TOP APP BAR
+       ===================================================================== */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(17, 19, 24, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--hairline);
+      padding: 12px 16px;
+    }
+
+    .top-bar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .mode-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      transition: background 0.25s var(--ease-m3);
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .mode-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-container);
+      color: var(--accent-text);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      max-width: 190px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: transform 0.15s var(--ease-m3), background 0.25s var(--ease-m3);
+    }
+
+    .mode-pill-btn:active { transform: scale(0.96); }
+
+    .top-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .status-chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--text-sub);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .status-chip.impact-on {
+      background: var(--mint-bg);
+      color: var(--mint);
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      background: var(--surface-1);
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.18s var(--ease-m3), color 0.18s var(--ease-m3);
+    }
+
+    .icon-btn:hover { background: var(--surface-2); color: var(--text); }
+    .icon-btn:active { transform: scale(0.94); }
+
+    /* =====================================================================
+       LAYOUT & MATERIAL 3 SURFACES
+       ===================================================================== */
+    .main-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 18px 16px 24px;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+      animation: m3In 0.22s var(--ease-m3);
+    }
+
+    @keyframes m3In {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .m3-card {
+      background: var(--surface-1);
+      border-radius: 24px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    .m3-subcard {
+      background: var(--surface-2);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .card-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .h-title {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .h-sub {
+      font-size: 13px;
+      color: var(--text-sub);
+      margin: 3px 0 0;
+    }
+
+    .section-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 22px 4px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Pills & Chips */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .chip-accent { background: var(--accent-container); color: var(--accent-text); }
+    .chip-tonal { background: var(--surface-2); color: var(--text-sub); }
+    .chip-teal { background: var(--teal-bg); color: var(--teal); }
+    .chip-sky { background: var(--sky-bg); color: var(--sky); }
+    .chip-amber { background: var(--amber-bg); color: var(--amber); }
+    .chip-rose { background: var(--rose-bg); color: var(--rose); }
+    .chip-mint { background: var(--mint-bg); color: var(--mint); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      min-height: 42px;
+      transition: transform 0.14s var(--ease-m3), background 0.2s var(--ease-m3), opacity 0.2s;
+    }
+
+    .btn:active { transform: scale(0.96); }
+    .btn-accent { background: var(--accent); color: var(--on-accent); }
+    .btn-tonal { background: var(--surface-2); color: var(--text); }
+    .btn-tonal:hover { background: var(--surface-3); }
+    .btn-danger { background: var(--rose-bg); color: var(--rose); }
+    .btn-full { width: 100%; padding: 14px 20px; font-size: 14.5px; }
+    .btn-sm { padding: 8px 14px; font-size: 12.5px; min-height: 36px; }
+    .btn-xs { padding: 6px 11px; font-size: 11.5px; min-height: 32px; }
+
+    /* Scrollable Chip Rails */
+    .chip-rail {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .chip-rail::-webkit-scrollbar { display: none; }
+
+    .rail-pill {
+      flex-shrink: 0;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: var(--surface-1);
+      color: var(--text-sub);
+      font-size: 13px;
+      font-weight: 700;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s var(--ease-m3);
+    }
+
+    .rail-pill.active {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+
+    /* Segmented 2-way Toggle */
+    .seg-control {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--surface-1);
+      padding: 4px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .seg-btn {
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-sub);
+      transition: all 0.2s var(--ease-m3);
+    }
+
+    .seg-btn.active {
+      background: var(--accent-container);
+      color: var(--accent-text);
+    }
+
+    /* =====================================================================
+       LIVE WORKOUT STOPWATCH CARD
+       ===================================================================== */
+    .stopwatch-card {
+      background: var(--surface-1);
+      border-radius: 24px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .sw-status {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-sub);
+    }
+
+    .sw-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: none;
+    }
+
+    .sw-pulse.live {
+      display: inline-block;
+      animation: m3Pulse 1.3s infinite;
+    }
+
+    @keyframes m3Pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(1.3); }
+    }
+
+    .sw-clock {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-top: 2px;
+    }
+
+    .sw-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* =====================================================================
+       CLINICAL GUARDRAIL BANNER & SESSION BLUEPRINT CARD
+       ===================================================================== */
+    .guardrail-banner {
+      background: var(--accent-container);
+      color: var(--accent-text);
+      border-radius: 20px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+
+    .guardrail-title {
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pillar-bar {
+      display: flex;
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      gap: 3px;
+      margin: 14px 0 10px;
+      background: var(--surface-2);
+    }
+
+    .pillar-seg {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .pillar-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .blueprint-obj {
+      font-size: 13px;
+      color: var(--text-sub);
+      margin: 0 0 14px;
+    }
+
+    .outline-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      padding: 4px 0;
+    }
+
+    .outline-drawer {
+      display: none;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .outline-drawer.open { display: block; }
+
+    .outline-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--text-sub);
+      padding: 4px 0;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 0.3s var(--ease-m3);
+    }
+
+    /* =====================================================================
+       EXERCISE CARDS (CALM, SPACIOUS PIXEL STYLE)
+       ===================================================================== */
+    .ex-card {
+      background: var(--surface-1);
+      border-radius: 24px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      transition: opacity 0.2s var(--ease-m3), background 0.2s var(--ease-m3);
+    }
+
+    .ex-card.all-done {
+      background: linear-gradient(180deg, var(--accent-soft), var(--surface-1) 65%);
+    }
+
+    .ex-card.skipped {
+      opacity: 0.55;
+    }
+
+    .ex-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .ex-title {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin: 0 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ex-target-line {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-sub);
+      margin-bottom: 12px;
+    }
+
+    .ex-cue {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      background: var(--surface-2);
+      padding: 10px 13px;
+      border-radius: 14px;
+      margin-bottom: 14px;
+    }
+
+    /* Swap Drawer */
+    .alt-drawer {
+      display: none;
+      background: var(--surface-2);
+      border-radius: 18px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+    .alt-drawer.open { display: block; }
+
+    .alt-item {
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface-1);
+      margin-bottom: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .alt-item.selected {
+      background: var(--accent-container);
+      color: var(--accent-text);
+    }
+
+    /* Per-Set Row */
+    .sets-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .set-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-2);
+      border-radius: 16px;
+      padding: 10px 8px;
+      min-width: 72px;
+      flex: 1 1 72px;
+      max-width: 96px;
+    }
+
+    .set-box.done {
+      background: var(--accent-container);
+    }
+
+    .set-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--surface-3);
+      color: var(--text-sub);
+      font-size: 12.5px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s var(--ease-m3);
+    }
+
+    .set-circle.done {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .rep-inp {
+      width: 100%;
+      text-align: center;
+      background: var(--surface-1);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 6px 4px;
+      font-size: 12px;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .rep-inp:focus {
+      border-color: var(--accent);
+    }
+
+    .rep-inp::placeholder {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* Work vs Rest Timer Row */
+    .timers-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .btn-work {
+      flex: 1;
+      min-width: 130px;
+      background: var(--teal-bg);
+      color: var(--teal);
+      border-radius: 999px;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-rest {
+      flex: 1;
+      min-width: 120px;
+      background: var(--amber-bg);
+      color: var(--amber);
+      border-radius: 999px;
+      padding: 9px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .note-inp {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid transparent;
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      outline: none;
+    }
+
+    .note-inp:focus { border-color: var(--accent); }
+    .note-inp::placeholder { color: var(--text-muted); }
+
+    /* =====================================================================
+       FOCUS HUB CARDS & BODY-PART SELECTOR GRID
+       ===================================================================== */
+    .mode-card {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-1);
+      border-radius: 24px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.16s var(--ease-m3), background 0.2s var(--ease-m3);
+    }
+
+    .mode-card:active { transform: scale(0.985); }
+
+    .mode-card.active-mode {
+      background: var(--accent-container);
+    }
+
+    .body-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .body-card {
+      text-align: left;
+      background: var(--surface-1);
+      border-radius: 20px;
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: transform 0.14s var(--ease-m3), background 0.2s;
+    }
+
+    .body-card:active { transform: scale(0.97); }
+    .body-card.active-part {
+      background: var(--accent-container);
+      color: var(--accent-text);
+    }
+
+    /* =====================================================================
+       STANDALONE PIXEL CLOCK TIMER
+       ===================================================================== */
+    .ring-wrap {
+      position: relative;
+      width: 224px;
+      height: 224px;
+      margin: 14px auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ring-svg {
+      position: absolute;
+      inset: 0;
+      transform: rotate(-90deg);
+    }
+
+    .ring-bg { fill: none; stroke: var(--surface-2); stroke-width: 10; }
+    .ring-fg { fill: none; stroke: var(--accent); stroke-width: 10; stroke-linecap: round; transition: stroke-dashoffset 0.25s linear, stroke 0.25s; }
+
+    .ring-center { text-align: center; z-index: 2; }
+    .ring-phase { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .ring-digits { font-size: 48px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin: 4px 0; }
+    .ring-round { font-size: 12.5px; color: var(--text-sub); font-weight: 600; }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .preset-tile {
+      text-align: left;
+      background: var(--surface-2);
+      border-radius: 16px;
+      padding: 12px 14px;
+      min-height: 58px;
+    }
+
+    .preset-tile:active { background: var(--surface-3); }
+
+    .input-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .field-lbl {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-sub);
+      margin-bottom: 5px;
+    }
+
+    .m3-inp {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid transparent;
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      outline: none;
+    }
+    .m3-inp:focus { border-color: var(--accent); }
+
+    /* =====================================================================
+       READINESS SLIDERS & HISTORY RECEIPTS
+       ===================================================================== */
+    .slider-tile {
+      background: var(--surface-2);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-3);
+      outline: none;
+      -webkit-appearance: none;
+      margin-top: 10px;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+    }
+
+    .stats-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 540px) {
+      .stats-4 { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .stat-tile {
+      background: var(--surface-1);
+      border-radius: 20px;
+      padding: 16px 14px;
+      text-align: center;
+    }
+
+    .stat-num { font-size: 22px; font-weight: 800; color: var(--accent); }
+    .stat-cap { font-size: 11.5px; color: var(--text-sub); margin-top: 2px; font-weight: 600; }
+
+    .receipt-card {
+      background: var(--surface-1);
+      border-radius: 22px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+
+    .receipt-drawer {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .receipt-drawer.open { display: block; }
+
+    .receipt-ex {
+      background: var(--surface-2);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+
+    /* Schedule Row */
+    .sched-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: var(--surface-2);
+      border-radius: 18px;
+      padding: 13px 15px;
+      margin-bottom: 10px;
+    }
+
+    .sched-day {
+      width: 46px;
+      padding: 6px 0;
+      border-radius: 12px;
+      background: var(--surface-3);
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* =====================================================================
+       FLOATING COUNTDOWN PILL (ABOVE BOTTOM NAV)
+       ===================================================================== */
+    .floating-pill {
+      position: fixed;
+      bottom: calc(var(--nav-height) + 12px);
+      left: 14px;
+      right: 14px;
+      max-width: 692px;
+      margin: 0 auto;
+      z-index: 48;
+      border-radius: 24px;
+      padding: 12px 16px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--surface-3);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+    }
+
+    .floating-pill.active { display: flex; }
+    .floating-pill.mode-rest .fp-tag, .floating-pill.mode-rest .fp-digits { color: var(--amber); }
+    .floating-pill.mode-work .fp-tag, .floating-pill.mode-work .fp-digits { color: var(--teal); }
+
+    .fp-tag { font-size: 10.5px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+    .fp-digits { font-size: 24px; font-weight: 800; line-height: 1.1; }
+    .fp-sub { font-size: 11.5px; color: var(--text-sub); max-width: 165px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* =====================================================================
+       MATERIAL 3 SETTINGS BOTTOM SHEET
+       ===================================================================== */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .sheet-backdrop.open { display: flex; }
+
+    .sheet-panel {
+      width: 100%;
+      max-width: 600px;
+      background: var(--surface-1);
+      border-radius: 28px 28px 0 0;
+      padding: 14px 20px 28px;
+      max-height: 88vh;
+      overflow-y: auto;
+      animation: sheetUp 0.24s var(--ease-m3);
+    }
+
+    @keyframes sheetUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .sheet-handle {
+      width: 38px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--surface-3);
+      margin: 0 auto 14px;
+    }
+
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-2);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+
+    /* Material 3 Switch */
+    .m3-switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .m3-switch input { opacity: 0; width: 0; height: 0; }
+    .m3-slider {
+      position: absolute;
+      inset: 0;
+      background: var(--surface-3);
+      border-radius: 999px;
+      transition: 0.22s var(--ease-m3);
+      cursor: pointer;
+    }
+    .m3-slider:before {
+      content: "";
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      left: 4px;
+      top: 4px;
+      border-radius: 50%;
+      background: var(--text-sub);
+      transition: 0.22s var(--ease-m3);
+    }
+    .m3-switch input:checked + .m3-slider { background: var(--accent); }
+    .m3-switch input:checked + .m3-slider:before {
+      transform: translateX(20px);
+      background: var(--on-accent);
+    }
+
+    /* =====================================================================
+       MATERIAL 3 BOTTOM NAVIGATION BAR (5 TABS + TONAL ICON PILL)
+       ===================================================================== */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-height);
+      background: rgba(25, 28, 34, 0.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--hairline);
+      z-index: 50;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+
+    .nav-item {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: var(--text-sub);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .nav-pill {
+      width: 56px;
+      height: 32px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.22s var(--ease-m3), color 0.22s var(--ease-m3);
+    }
+
+    .nav-item svg {
+      width: 21px;
+      height: 21px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .nav-item.active { color: var(--text); }
+    .nav-item.active .nav-pill {
+      background: var(--accent-container);
+      color: var(--accent);
+    }
+
+
+    /* Cardio / Actual Time & HR Input Strip */
+    .cardio-metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+      background: var(--surface-2);
+      border-radius: 16px;
+      padding: 10px 12px;
+    }
+    @media (min-width: 480px) {
+      .cardio-metrics-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .cm-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cm-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .cm-inp {
+      width: 100%;
+      background: var(--surface-1);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 7px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      outline: none;
+      text-align: center;
+    }
+    .cm-inp:focus { border-color: var(--accent); }
+    .cm-inp.hr-inp:focus { border-color: var(--rose); }
+    .cm-inp::placeholder { color: var(--text-muted); font-weight: 500; }
+
+    /* Cardio Progression Card in History */
+    .cp-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin: 12px 0;
+    }
+    @media (min-width: 520px) {
+      .cp-kpi-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    .cp-kpi {
+      background: var(--surface-2);
+      border-radius: 14px;
+      padding: 10px 12px;
+    }
+    .cp-kpi-lbl { font-size: 10.5px; color: var(--text-sub); font-weight: 600; }
+    .cp-kpi-val { font-size: 17px; font-weight: 800; margin-top: 2px; }
+    .cp-kpi-sub { font-size: 10.5px; color: var(--text-muted); margin-top: 1px; }
+    .cp-chart-wrap {
+      background: var(--surface-2);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 12px;
+      overflow-x: auto;
+    }
+    .cp-log-row {
+      background: var(--surface-2);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: calc(var(--nav-height) + 78px);
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: var(--surface-3);
+      color: var(--text);
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.24s var(--ease-m3);
+      z-index: 80;
+      max-width: 90vw;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body data-mode="full">
+
+  <!-- ==================== MINIMAL STICKY TOP APP BAR ==================== -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-group">
+        <span class="mode-dot"></span>
+        <span class="brand-name">PITCH BEAST</span>
+        <button id="activeModePill" class="mode-pill-btn" onclick="switchTab('focus')" title="Switch Focus Mode">
+          Full Program • W1 ▾
+        </button>
+      </div>
+      <div class="top-right">
+        <span id="topImpactChip" class="status-chip">Zero-Impact</span>
+        <button class="icon-btn" onclick="openSettingsSheet()" aria-label="Settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="main-wrap">
+
+    <!-- ==================== TAB 1: TRAIN ==================== -->
+    <section id="tab-train" class="tab-panel active">
+
+      <!-- Live Workout Duration Stopwatch -->
+      <div class="stopwatch-card">
+        <div>
+          <div class="sw-status">
+            <span id="swPulse" class="sw-pulse"></span>
+            <span id="swStatusText">Session Timer</span>
+          </div>
+          <div id="swClock" class="sw-clock num">00:00</div>
+        </div>
+        <div class="sw-actions">
+          <button id="swStartBtn" class="btn btn-accent btn-sm" onclick="startOrResumeStopwatch()">▶ Start</button>
+          <button id="swPauseBtn" class="btn btn-tonal btn-sm" style="display:none;" onclick="pauseStopwatch()">⏸ Pause</button>
+          <button id="swEndBtn" class="btn btn-danger btn-sm" style="display:none;" onclick="endStopwatch()">⏹ End</button>
+        </div>
+      </div>
+
+      <!-- Recovery Body-Part Chip Rail (Visible only in Recovery Mode) -->
+      <div id="recoveryPartRail" class="chip-rail" style="display:none;"></div>
+
+      <!-- Session Sub-Pills (Dynamic per Active Mode / Body Part) -->
+      <div id="sessionSubRail" class="chip-rail"></div>
+
+      <!-- Clinical Guardrail Banner (Shown for Knee PFPS/Meniscus Protocol) -->
+      <div id="guardrailContainer"></div>
+
+      <!-- Structured Session Blueprint Card -->
+      <div id="blueprintCard" class="m3-card"></div>
+
+      <!-- Exercise Cards -->
+      <div id="exerciseListArea"></div>
+
+      <!-- Complete & Log Session Box -->
+      <div class="m3-card" style="margin-top:18px;">
+        <div id="manualMinsRow" style="display:none; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px; font-size:13px; color:var(--text-sub);">
+          <span>Timer wasn't started — optional minutes:</span>
+          <input id="manualMinsInput" class="m3-inp num" type="number" min="1" max="240" placeholder="e.g. 35" style="width:92px; text-align:center; padding:8px;" />
+        </div>
+        <button class="btn btn-accent btn-full" onclick="completeAndLogSession()">
+          ✓ Complete &amp; Log Routine to History
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: FOCUS HUB ==================== -->
+    <section id="tab-focus" class="tab-panel">
+      <div class="seg-control">
+        <button id="focusSegModes" class="seg-btn active" onclick="setFocusSubView('modes')">Focus Modes</button>
+        <button id="focusSegPlan" class="seg-btn" onclick="setFocusSubView('plan')">Weekly Plan</button>
+      </div>
+
+      <div id="focusModesView">
+        <div style="margin-bottom:14px; padding:0 4px;">
+          <h2 class="h-title">Choose Your Training Focus</h2>
+          <p class="h-sub">Switching modes reloads the entire app for that goal while saving your progress independently in every section.</p>
+        </div>
+        <div id="focusModeCards"></div>
+
+        <div class="section-label">
+          <span>Recovery &amp; Rehab — Target Body Part</span>
+          <span class="chip chip-teal" style="text-transform:none;">Athlete Protocols</span>
+        </div>
+        <div id="focusBodyGrid" class="body-grid"></div>
+      </div>
+
+      <div id="focusPlanView" style="display:none;">
+        <div class="m3-card">
+          <div class="card-row" style="margin-bottom:14px;">
+            <div>
+              <h2 id="weeklyPlanTitle" class="h-title">Weekly Blueprint</h2>
+              <p id="weeklyPlanSub" class="h-sub">Structured around your active focus mode</p>
+            </div>
+            <span id="weeklyPlanBadge" class="chip chip-accent">7-Day Split</span>
+          </div>
+          <div id="weeklyPlanList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: PIXEL CLOCK TIMER ==================== -->
+    <section id="tab-timer" class="tab-panel">
+      <div class="m3-card">
+        <div class="card-row">
+          <div>
+            <h2 class="h-title">Interval &amp; Hold Clock</h2>
+            <p class="h-sub">Offline Web Audio chimes • Mode-smart presets</p>
+          </div>
+          <button id="timerMuteBtn" class="btn btn-tonal btn-xs" onclick="toggleMute()">🔊 Sound On</button>
+        </div>
+
+        <div class="ring-wrap">
+          <svg class="ring-svg" width="224" height="224" viewBox="0 0 224 224">
+            <circle class="ring-bg" cx="112" cy="112" r="98"></circle>
+            <circle id="tabRingFg" class="ring-fg" cx="112" cy="112" r="98" stroke-dasharray="615.75" stroke-dashoffset="0"></circle>
+          </svg>
+          <div class="ring-center">
+            <div id="tabTimerPhase" class="ring-phase">READY</div>
+            <div id="tabTimerDigits" class="ring-digits num">00:35</div>
+            <div id="tabTimerRound" class="ring-round num">Round 1 / 3</div>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-bottom:20px;">
+          <button id="tabTimerStartBtn" class="btn btn-accent" style="flex:2;" onclick="toggleTabTimer()">Start Clock</button>
+          <button class="btn btn-tonal" style="flex:1;" onclick="resetTabTimer()">Reset</button>
+        </div>
+
+        <div class="section-label" style="margin-top:0;">Quick Presets</div>
+        <div id="timerPresetsGrid" class="preset-grid"></div>
+
+        <div class="section-label">Custom Interval</div>
+        <div class="input-3">
+          <div>
+            <label class="field-lbl" for="custWork">Work (s)</label>
+            <input id="custWork" class="m3-inp num" type="number" min="3" max="900" value="35" onchange="applyCustomTabTimer()" />
+          </div>
+          <div>
+            <label class="field-lbl" for="custRest">Rest (s)</label>
+            <input id="custRest" class="m3-inp num" type="number" min="0" max="600" value="60" onchange="applyCustomTabTimer()" />
+          </div>
+          <div>
+            <label class="field-lbl" for="custRounds">Rounds</label>
+            <input id="custRounds" class="m3-inp num" type="number" min="1" max="40" value="3" onchange="applyCustomTabTimer()" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: CHECK-IN ==================== -->
+    <section id="tab-checkin" class="tab-panel">
+      <div id="readinessBanner" class="m3-card" style="background:var(--mint-bg); color:var(--mint);">
+        <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em;">Readiness Traffic Light</div>
+        <div id="readinessTitle" style="font-size:18px; font-weight:800; margin-top:4px;">GREEN — Cleared to Train</div>
+        <div id="readinessDesc" style="font-size:13px; opacity:0.9; margin-top:4px;">All markers are in the safe 0–2/10 zone. Keep breathing smooth and form crisp.</div>
+      </div>
+
+      <div class="m3-card">
+        <h2 class="h-title" style="margin-bottom:4px;">Pre-Session Pain &amp; Readiness</h2>
+        <p class="h-sub" style="margin-bottom:16px;">Rate honestly before starting your routine</p>
+
+        <div class="slider-tile">
+          <div class="card-row">
+            <span style="font-weight:700; font-size:13.5px;">Right Knee Pain / Tracking</span>
+            <span id="rVal-knee" class="chip chip-mint num">0 / 10</span>
+          </div>
+          <input type="range" id="rSlider-knee" min="0" max="10" value="0" oninput="updateReadinessUI('knee', this.value)" />
+        </div>
+
+        <div class="slider-tile">
+          <div class="card-row">
+            <span style="font-weight:700; font-size:13.5px;">Shin &amp; Foot Soreness</span>
+            <span id="rVal-shin" class="chip chip-mint num">0 / 10</span>
+          </div>
+          <input type="range" id="rSlider-shin" min="0" max="10" value="0" oninput="updateReadinessUI('shin', this.value)" />
+        </div>
+
+        <div class="slider-tile">
+          <div class="card-row">
+            <span style="font-weight:700; font-size:13.5px;">Head Pressure / Fatigue</span>
+            <span id="rVal-head" class="chip chip-mint num">0 / 10</span>
+          </div>
+          <input type="range" id="rSlider-head" min="0" max="10" value="0" oninput="updateReadinessUI('head', this.value)" />
+        </div>
+
+        <button class="btn btn-accent btn-full" style="margin-top:6px;" onclick="saveReadinessLog()">Save Check-In</button>
+      </div>
+
+      <div class="m3-card">
+        <h3 class="h-title" style="font-size:16px; margin-bottom:12px;">Recent Check-Ins</h3>
+        <div id="readinessHistoryList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: HISTORY ==================== -->
+    <section id="tab-history" class="tab-panel">
+      <div class="stats-4">
+        <div class="stat-tile">
+          <div id="statSessions" class="stat-num num">0</div>
+          <div class="stat-cap">Sessions</div>
+        </div>
+        <div class="stat-tile">
+          <div id="statTotalTime" class="stat-num num">0m</div>
+          <div class="stat-cap">Total Time</div>
+        </div>
+        <div class="stat-tile">
+          <div id="statActiveDays" class="stat-num num">0</div>
+          <div class="stat-cap">Active Days</div>
+        </div>
+        <div class="stat-tile">
+          <div id="statStreak" class="stat-num num">0d</div>
+          <div class="stat-cap">Streak</div>
+        </div>
+      </div>
+
+      <!-- Focus Distribution Card -->
+      <div class="m3-card">
+        <div class="card-row" style="margin-bottom:6px;">
+          <h3 class="h-title" style="font-size:15.5px;">Focus Distribution</h3>
+          <span class="chip chip-tonal">Sessions &amp; Time</span>
+        </div>
+        <div id="focusDistBar" class="pillar-bar"></div>
+        <div id="focusDistLegend" class="pillar-chips" style="margin-bottom:0;"></div>
+      </div>
+
+      <!-- Cardio & Heart Rate Progression Card -->
+      <div class="m3-card" id="cardioProgressCard">
+        <div class="card-row" style="margin-bottom:8px;">
+          <div>
+            <h3 class="h-title" style="font-size:15.5px;">Cardio &amp; Heart Rate Progression</h3>
+            <p class="h-sub" style="margin-top:2px;">Track work duration &amp; HR efficiency over time</p>
+          </div>
+          <select id="cardioExerciseFilter" class="m3-inp" style="width:auto; min-width:130px; padding:6px 10px; font-size:12px;" onchange="renderCardioProgression()">
+            <option value="all">All Cardio</option>
+          </select>
+        </div>
+        <div id="cardioProgressBody"></div>
+      </div>
+
+      <!-- History Filter Chip Rail -->
+      <div id="historyFilterRail" class="chip-rail">
+        <button class="rail-pill active" data-hf="all" onclick="setHistoryFilter('all')">All</button>
+        <button class="rail-pill" data-hf="full" onclick="setHistoryFilter('full')">Full Program</button>
+        <button class="rail-pill" data-hf="recovery" onclick="setHistoryFilter('recovery')">Recovery</button>
+        <button class="rail-pill" data-hf="cardio" onclick="setHistoryFilter('cardio')">Cardio</button>
+        <button class="rail-pill" data-hf="power" onclick="setHistoryFilter('power')">Power</button>
+        <button class="rail-pill" data-hf="mobility" onclick="setHistoryFilter('mobility')">Mobility</button>
+      </div>
+
+      <!-- Detailed Session Receipt Cards -->
+      <div id="historyReceiptsList"></div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FLOATING COUNTDOWN PILL ==================== -->
+  <div id="floatingPill" class="floating-pill mode-rest">
+    <div style="min-width:0;">
+      <div id="fpTag" class="fp-tag">Rest Timer</div>
+      <div id="fpDigits" class="fp-digits num">00:45</div>
+      <div id="fpSub" class="fp-sub">Exercise</div>
+    </div>
+    <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+      <button class="btn btn-tonal btn-xs" onclick="adjustFloatingTimer(-15)">-15s</button>
+      <button class="btn btn-tonal btn-xs" onclick="adjustFloatingTimer(15)">+15s</button>
+      <button id="fpPauseBtn" class="btn btn-accent btn-xs" onclick="toggleFloatingTimer()">Pause</button>
+      <button class="btn btn-tonal btn-xs" onclick="closeFloatingTimer()">✕</button>
+    </div>
+  </div>
+
+  <!-- ==================== MATERIAL 3 SETTINGS BOTTOM SHEET ==================== -->
+  <div id="settingsSheet" class="sheet-backdrop" onclick="if(event.target===this) closeSettingsSheet()">
+    <div class="sheet-panel">
+      <div class="sheet-handle"></div>
+      <div class="card-row" style="margin-bottom:16px;">
+        <h2 class="h-title">Settings &amp; Data</h2>
+        <button class="btn btn-tonal btn-xs" onclick="closeSettingsSheet()">Done</button>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div style="font-weight:700; font-size:14px;">Program Week (1–12)</div>
+          <div style="font-size:12px; color:var(--text-sub);">Scales volume &amp; holds in Full Program</div>
+        </div>
+        <select id="settingsWeekSelect" class="m3-inp num" style="width:112px; padding:8px 10px;" onchange="onWeekChange(this.value)"></select>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div style="font-weight:700; font-size:14px;">Impact Clearance</div>
+          <div id="setImpactSub" style="font-size:12px; color:var(--text-sub);">OFF • Zero-impact swaps active</div>
+        </div>
+        <label class="m3-switch">
+          <input type="checkbox" id="settingsImpactToggle" onchange="onImpactChange(this.checked)" />
+          <span class="m3-slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div style="font-weight:700; font-size:14px;">Slam Ball Mode</div>
+          <div id="setSlamSub" style="font-size:12px; color:var(--text-sub);">ON • Dead-weight slams enabled</div>
+        </div>
+        <label class="m3-switch">
+          <input type="checkbox" id="settingsSlamToggle" onchange="onSlamChange(this.checked)" />
+          <span class="m3-slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <div style="font-weight:700; font-size:14px;">Timer Sound Chimes</div>
+          <div style="font-size:12px; color:var(--text-sub);">Offline Web Audio alerts</div>
+        </div>
+        <label class="m3-switch">
+          <input type="checkbox" id="settingsSoundToggle" onchange="onSoundChange(this.checked)" />
+          <span class="m3-slider"></span>
+        </label>
+      </div>
+
+      <div class="section-label" style="margin-top:16px;">Backup &amp; Restore</div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn btn-tonal btn-sm" style="flex:1;" onclick="exportBackup()">⬇ Export JSON</button>
+        <label class="btn btn-tonal btn-sm" style="flex:1; cursor:pointer;">
+          ⬆ Import JSON
+          <input type="file" accept=".json" style="display:none;" onchange="importBackup(event)" />
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MATERIAL 3 BOTTOM NAVIGATION ==================== -->
+  <nav class="bottom-nav" aria-label="Primary Navigation">
+    <button class="nav-item active" data-tab="train" onclick="switchTab('train')">
+      <span class="nav-pill">
+        <svg viewBox="0 0 24 24"><path d="M6.5 6.5h11M6.5 17.5h11M3 10v4M21 10v4M6 8v8M18 8v8M9 12h6"/></svg>
+      </span>
+      <span>Train</span>
+    </button>
+    <button class="nav-item" data-tab="focus" onclick="switchTab('focus')">
+      <span class="nav-pill">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+      </span>
+      <span>Focus</span>
+    </button>
+    <button class="nav-item" data-tab="timer" onclick="switchTab('timer')">
+      <span class="nav-pill">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
+      </span>
+      <span>Timer</span>
+    </button>
+    <button class="nav-item" data-tab="checkin" onclick="switchTab('checkin')">
+      <span class="nav-pill">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+      </span>
+      <span>Check-In</span>
+    </button>
+    <button class="nav-item" data-tab="history" onclick="switchTab('history')">
+      <span class="nav-pill">
+        <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+      </span>
+      <span>History</span>
+    </button>
+  </nav>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    /* =====================================================================
+       STATE & INDEPENDENT SECTION PROGRESS (MIGRATES v1 / v2 -> v3)
+       ===================================================================== */
+    const STORAGE_KEY = 'pitch_beast_os_v3';
+    const LEGACY_KEYS = ['pitch_beast_os_v2', 'pitch_beast_os_v1'];
+
+    function createEmptySectionState(defaultSub) {
+      return {
+        activeSub: defaultSub,
+        workoutTimer: { isRunning: false, startTimestamp: null, accumulatedMs: 0 },
+        setsDone: {},
+        repsLogged: {},
+        metrics: {},
+        notes: {},
+        skipped: {}
+      };
+    }
+
+    const DEFAULT_STATE = {
+      activeMode: 'full',          // 'full' | 'recovery' | 'cardio' | 'power' | 'mobility'
+      recoveryPart: 'knee',        // 'knee' | 'ankle' | 'foot_shin' | 'hip_groin' | 'hamstring' | 'back_core' | 'full_body'
+      week: 1,
+      impactCleared: false,
+      slamBallMode: true,
+      muted: false,
+      sections: {},                // Independent saved progress keyed by sectionKey()
+      selectedAlt: {},             // { exId: variantId }
+      customAltName: {},           // { exId: "Name" }
+      seededHistoryV1: true,
+      history: [
+        {
+          id: 'log_20261217_z2',
+          date: '2026-12-17T20:36:00.000Z',
+          mode: 'cardio',
+          modeLabel: 'Cardio',
+          stageBadge: 'Cardio • Base',
+          sessionTitle: 'Zone 2 Aerobic Base',
+          pillars: [
+            { name: 'Aerobic Base', pct: 80, color: '#7DD3FC' },
+            { name: 'Nasal Control', pct: 20, color: '#5EEAD4' }
+          ],
+          durationMs: 932000,
+          durationLabel: '15m 32s',
+          totalSetsDone: 1,
+          completedCount: 1,
+          skippedCount: 0,
+          exercises: [
+            {
+              name: 'Steady Bike / Incline Walk (30m)',
+              isSwapped: false,
+              skipped: false,
+              isCardio: true,
+              setsDone: 1,
+              totalSets: 1,
+              repsPerSet: ['S1: 12m'],
+              warmupMins: 3,
+              workMins: 12,
+              cooldownMins: 3,
+              avgHr: 145,
+              note: 'Matrix bike - Level 6, 3min warm up, Level 10, 12 mins work, Level 6, 3 mins cool down'
+            },
+            {
+              name: '5-Min Nasal Cooldown',
+              isSwapped: false,
+              skipped: false,
+              isCardio: true,
+              setsDone: 0,
+              totalSets: 1,
+              repsPerSet: ['S1: -'],
+              warmupMins: null,
+              workMins: null,
+              cooldownMins: null,
+              avgHr: null,
+              note: ''
+            }
+          ]
+        },
+        {
+          id: 'log_20261203_sessA',
+          date: '2026-12-03T21:43:00.000Z',
+          mode: 'full',
+          modeLabel: 'Full Program',
+          stageBadge: 'Week 1 • Phase 1: Foundation',
+          sessionTitle: 'Session A: Power & Lower-Limb Armor',
+          pillars: [
+            { name: 'Athletic', pct: 100, color: '#86EFAC' }
+          ],
+          durationMs: 2275000,
+          durationLabel: '37m 55s',
+          totalSetsDone: 15,
+          completedCount: 6,
+          skippedCount: 0,
+          exercises: []
+        }
+      ],
+      readinessLogs: [],
+      habitDates: []
+    };
+
+    let state = loadState();
+    let activeTab = 'train';
+    let focusSubView = 'modes';
+    let historyFilter = 'all';
+
+    function cloneSafe(o) { return JSON.parse(JSON.stringify(o)); }
+
+    function loadState() {
+      try {
+        let raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return mergeState(JSON.parse(raw));
+        for (const k of LEGACY_KEYS) {
+          const leg = localStorage.getItem(k);
+          if (leg) {
+            const migrated = migrateLegacy(JSON.parse(leg));
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated));
+            return migrated;
+          }
+        }
+      } catch (e) {}
+      return cloneSafe(DEFAULT_STATE);
+    }
+
+    function migrateLegacy(old) {
+      const s = cloneSafe(DEFAULT_STATE);
+      s.week = old.week || 1;
+      s.impactCleared = !!old.impactCleared;
+      s.slamBallMode = old.slamBallMode !== undefined ? !!old.slamBallMode : true;
+      s.muted = !!old.muted;
+      s.selectedAlt = old.selectedAlt || {};
+      s.customAltName = old.customAltName || {};
+      s.readinessLogs = Array.isArray(old.readinessLogs) ? old.readinessLogs : [];
+      s.habitDates = Array.isArray(old.habitDates) ? old.habitDates : [];
+      s.history = (Array.isArray(old.history) ? old.history : []).map(h => ({
+        mode: h.mode || 'full',
+        modeLabel: h.modeLabel || 'Full Program',
+        pillars: h.pillars || [{ name: 'Athletic', pct: 100 }],
+        ...h
+      }));
+      s.sections.full = {
+        activeSub: old.activeSub || 'sessionA',
+        workoutTimer: old.workoutTimer || { isRunning: false, startTimestamp: null, accumulatedMs: 0 },
+        setsDone: old.setsDone || {},
+        repsLogged: old.repsLogged || {},
+        notes: old.notes || {},
+        skipped: old.skipped || {}
+      };
+      return s;
+    }
+
+    function mergeState(p) {
+      const base = cloneSafe(DEFAULT_STATE);
+      return {
+        ...base,
+        ...p,
+        sections: p.sections || {},
+        selectedAlt: p.selectedAlt || {},
+        customAltName: p.customAltName || {},
+        history: Array.isArray(p.history) ? p.history : [],
+        readinessLogs: Array.isArray(p.readinessLogs) ? p.readinessLogs : [],
+        habitDates: Array.isArray(p.habitDates) ? p.habitDates : []
+      };
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+      catch (e) { showToast('Storage full — export a JSON backup'); }
+    }
+
+    function getSectionKey(mode = state.activeMode, part = state.recoveryPart) {
+      return mode === 'recovery' ? `recovery_${part}` : mode;
+    }
+
+    function getSectionState(key = getSectionKey()) {
+      if (!state.sections[key]) {
+        const subs = getSubsForSection(key);
+        state.sections[key] = createEmptySectionState(subs[0]?.id || 's1');
+      }
+      if (!state.sections[key].metrics) state.sections[key].metrics = {};
+      return state.sections[key];
+    }
+
+    /* =====================================================================
+       WEB AUDIO CHIMES (100% OFFLINE)
+       ===================================================================== */
+    let audioCtx = null;
+    function unlockAudio() {
+      try {
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      } catch (e) {}
+    }
+
+    function playChime(type = 'work') {
+      if (state.muted) return;
+      try {
+        unlockAudio();
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+        const freqs = type === 'rest' ? [523.25, 659.25] : [659.25, 880, 1046.5];
+        freqs.forEach((f, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(f, now + idx * 0.12);
+          gain.gain.setValueAtTime(0.001, now + idx * 0.12);
+          gain.gain.exponentialRampToValueAtTime(0.15, now + idx * 0.12 + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.12 + 0.22);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + idx * 0.12);
+          osc.stop(now + idx * 0.12 + 0.24);
+        });
+        if (navigator.vibrate) navigator.vibrate(type === 'rest' ? [100, 60, 100] : [180, 70, 180]);
+      } catch (e) {}
+    }
+
+    /* =====================================================================
+       FOCUS MODES, RECOVERY BODY PARTS & STRUCTURED PROGRAM LIBRARY
+       ===================================================================== */
+    const FOCUS_MODES = [
+      {
+        id: 'full', name: 'Full 12-Week Program', short: 'Full Program', color: '#86EFAC',
+        desc: 'Complete athletic & bulletproofing split: Power, Engine, Zone 2 & Daily Habits.',
+        pillars: ['Power', 'Endurance', 'Tendon Armor']
+      },
+      {
+        id: 'recovery', name: 'Recovery & Rehab', short: 'Recovery', color: '#5EEAD4',
+        desc: 'Targeted athlete injury rehab & tissue recovery — includes your Knee PFPS / Meniscus protocol.',
+        pillars: ['Isometric Load', 'Tracking', 'Joint Mobility']
+      },
+      {
+        id: 'cardio', name: 'Cardio & Endurance', short: 'Cardio', color: '#7DD3FC',
+        desc: 'Dedicated stamina engine track: Zone 2 Base, VO2max, 5-a-Side RSA & Active Flush.',
+        pillars: ['Zone 2 Base', 'VO2max', 'RSA Recovery']
+      },
+      {
+        id: 'power', name: 'Power & Strength', short: 'Power', color: '#FDBA74',
+        desc: 'Explosive force, ballistic rotational power, lower-limb tendon armor & anti-rotation core.',
+        pillars: ['Ballistic Power', 'Tendon Force', 'Core Strength']
+      },
+      {
+        id: 'mobility', name: 'Mobility & Joint Health', short: 'Mobility', color: '#FDA4AF',
+        desc: 'Movement quality, hip & thoracic unlock, ankle dorsiflexion & daily barefoot armor.',
+        pillars: ['Mobility', 'Decompression', 'Foot Control']
+      }
+    ];
+
+    const RECOVERY_PARTS = [
+      { id: 'knee', name: 'Knee', sub: 'PFPS & Lateral Meniscus', tag: 'Active Rehab' },
+      { id: 'ankle', name: 'Ankle & Achilles', sub: 'Tendon Load & Stability', tag: '' },
+      { id: 'foot_shin', name: 'Foot & Shin', sub: 'Shin Splints & Plantar', tag: '' },
+      { id: 'hip_groin', name: 'Hip & Groin', sub: 'Adductor & Glute Armor', tag: '' },
+      { id: 'hamstring', name: 'Hamstring', sub: 'Eccentric & Nerve Glide', tag: '' },
+      { id: 'back_core', name: 'Lower Back & Core', sub: 'McGill Big 3 & Flush', tag: '' },
+      { id: 'full_body', name: 'Full Body Flush', sub: 'Blood Flow & CNS Reset', tag: '' }
+    ];
+
+    function getPhaseInfo(week) {
+      if (week <= 4) return { phase: 1, label: 'Phase 1: Foundation' };
+      if (week <= 8) return { phase: 2, label: 'Phase 2: Power' };
+      return { phase: 3, label: 'Phase 3: Peak' };
+    }
+
+    function getSubsForSection(secKey) {
+      if (secKey === 'full') return [
+        { id: 'sessionA', label: 'Session A: Power & Armor' },
+        { id: 'sessionB', label: 'Session B: Engine & Core' },
+        { id: 'sessionC', label: 'Session C: Zone 2 & Flush' },
+        { id: 'habits', label: 'Daily 5-Min Habits' }
+      ];
+      if (secKey === 'recovery_knee') return [
+        { id: 'k_stage1', label: 'Stage 1: Calm & Isometric' },
+        { id: 'k_stage2', label: 'Stage 2: Alignment & Eccentric' },
+        { id: 'k_stage3', label: 'Stage 3: Return-to-Pitch' }
+      ];
+      if (secKey === 'recovery_ankle') return [
+        { id: 'an_load', label: 'Tendon Load & Iso' },
+        { id: 'an_mob', label: 'Stability & Mobility' }
+      ];
+      if (secKey === 'recovery_foot_shin') return [
+        { id: 'fs_armor', label: 'Shin & Soleus Armor' },
+        { id: 'fs_reset', label: 'Barefoot Plantar Reset' }
+      ];
+      if (secKey === 'recovery_hip_groin') return [
+        { id: 'hg_armor', label: 'Adductor & Glute Armor' },
+        { id: 'hg_flow', label: 'Hip Capsule Flow' }
+      ];
+      if (secKey === 'recovery_hamstring') return [
+        { id: 'hm_load', label: 'Tendon Load & Eccentric' },
+        { id: 'hm_glide', label: 'Glide & Recovery' }
+      ];
+      if (secKey === 'recovery_back_core') return [
+        { id: 'bc_big3', label: 'McGill Stability Big 3' },
+        { id: 'bc_decomp', label: 'Decompression' }
+      ];
+      if (secKey === 'recovery_full_body') return [
+        { id: 'fb_flow', label: 'Active Blood Flow' },
+        { id: 'fb_cns', label: 'CNS Reset' }
+      ];
+      if (secKey === 'cardio') return [
+        { id: 'c_zone2', label: 'Zone 2 Aerobic Base' },
+        { id: 'c_vo2', label: 'VO2max 4×4 / 3×2' },
+        { id: 'c_rsa', label: '5-a-Side RSA' },
+        { id: 'c_flush', label: 'Active Flush & Nasal' }
+      ];
+      if (secKey === 'power') return [
+        { id: 'p_ballistic', label: 'Ballistic & Rotational' },
+        { id: 'p_force', label: 'Lower-Limb Force & Armor' },
+        { id: 'p_core', label: 'Anti-Rotation Core' }
+      ];
+      if (secKey === 'mobility') return [
+        { id: 'm_lower', label: 'Lower-Body Flow' },
+        { id: 'm_hip_t', label: 'Hip & Thoracic Unlock' },
+        { id: 'm_foot', label: 'Daily 5-Min Barefoot' }
+      ];
+      return [{ id: 's1', label: 'Session' }];
+    }
+
+    function exObj(id, pillar, name, sets, target, tempo, restSec, workSec, cue, alts = []) {
+      return {
+        id, pillar,
+        primary: { name, sets, target, tempo, restSec, workSec, cue },
+        alts: alts.map((a, i) => ({ id: `${id}_alt${i}`, sets, target, tempo, restSec, workSec, ...a }))
+      };
+    }
+
+    function getSessionBlueprint(secKey, subId) {
+      const p = getPhaseInfo(state.week).phase;
+      const impact = state.impactCleared;
+      const slam = state.slamBallMode;
+      const wallSec = p === 1 ? 35 : p === 2 ? 45 : 60;
+      const z2Mins = state.week <= 4 ? 30 : state.week <= 8 ? 38 : 45;
+
+      /* ---------------- RECOVERY: KNEE (PFPS + LATERAL MENISCUS) ---------------- */
+      if (secKey === 'recovery_knee') {
+        const guardrail = {
+          title: 'Pain Traffic Light • PFPS & Lateral Meniscus',
+          text: '0–3/10 mild discomfort during exercise is acceptable if it settles within 24h. Avoid deep loaded flexion (>90°), twisting on a planted foot, and bouncing impacts. Stop on sharp lateral joint-line catching or swelling.'
+        };
+        if (subId === 'k_stage1') return {
+          title: 'Stage 1: Calm & Isometric Load',
+          duration: '~25 min', stageBadge: 'Knee Rehab • Stage 1', guardrail,
+          pillars: [
+            { name: 'Isometric Analgesia', pct: 45, color: '#5EEAD4' },
+            { name: 'VMO & Tracking', pct: 35, color: '#7DD3FC' },
+            { name: 'Joint Mobility', pct: 20, color: '#86EFAC' }
+          ],
+          objective: 'Calm kneecap irritation through isometric analgesia, wake up the VMO and glute medius for clean patellar tracking, and nourish the lateral meniscus with zero-shear gliding.',
+          blocks: [
+            {
+              name: '1. Isometric Analgesia & VMO Activation',
+              exercises: [
+                exObj('rk1_wall', 'Isometric', '45–60° Wall Sit Isometric', 3, '35s', 'Isometric Hold', 60, 35,
+                  'Shins vertical, knees aligned over 2nd/3rd toes—never deeper than 60°. Breathe continuously.',
+                  [
+                    { name: 'Spanish Squat Isometric (45–60°)', cue: 'Heavy band behind knees anchored to rack; sit back with vertical shins.' },
+                    { name: '45° Seated Leg Extension Isometric', cue: 'Hold light resistance steady at 45° knee angle to calm anterior knee.' }
+                  ]),
+                exObj('rk1_tke', 'Tracking', 'Terminal Knee Extension (Band / Towel Quad Set)', 3, '15', '3s Squeeze', 45, null,
+                  'Lock knee smoothly into full extension and squeeze inner quad (VMO) for 3 seconds with zero joint shear.',
+                  [
+                    { name: 'Towel Under Knee Quad Press', cue: 'Press back of knee gently into a rolled towel on the floor for 3s.' },
+                    { name: 'Seated Quad Contractions', cue: 'Sit tall with leg straight; tighten quad cleanly without lifting heel.' }
+                  ]),
+                exObj('rk1_slr', 'Strength', 'Supine Straight Leg Raise', 3, '12/leg', '2s Up / 3s Down', 45, null,
+                  'Lock quad first, then lift straight leg to match opposite bent knee—builds quad strength with zero kneecap compression.',
+                  [
+                    { name: 'Isometric Quad Hold + Heel Lift', cue: 'Squeeze quad tightly and hover heel 2 inches off floor for 5s.' },
+                    { name: 'Short-Arc Quad over Bolster', cue: 'Place rolled towel under knee and straighten the last 30° smoothly.' }
+                  ])
+              ]
+            },
+            {
+              name: '2. Hip Alignment, Meniscus Glide & Shock Absorption',
+              exercises: [
+                exObj('rk1_abd', 'Hip Alignment', 'Side-Lying Wall-Slide Hip Abduction', 3, '15/side', '2s Top', 45, null,
+                  'Slide top heel up the wall behind you—fires glute medius to stop inward knee collapse (valgus).',
+                  [
+                    { name: 'Banded Clamshells', cue: 'Keep pelvis stacked; open top knee smoothly against light band.' },
+                    { name: 'Standing Band Hip Abduction', cue: 'Hold wall for balance; sweep outside leg slightly back and out.' }
+                  ]),
+                exObj('rk1_slide', 'Mobility', 'Pain-Free Seated Heel Slides', 2, '15', 'Slow Glide', 30, null,
+                  'Slide heel gently in and out through a pain-free arc to pump synovial fluid across the lateral meniscus without pinching.',
+                  [
+                    { name: 'Supine Wall Slides', cue: 'Lie on back with feet on wall; slide heel down gently within pain-free range.' },
+                    { name: 'Zero-Resistance Stationary Bike Spin (5m)', sets: 1, target: '5m', workSec: 300, cue: 'High seat, zero resistance, smooth easy circles.' }
+                  ]),
+                exObj('rk1_calf', 'Shock Armor', 'Straight-Leg Double Calf Raises', 2, '16', '2s Top / 3s Down', 45, null,
+                  'Drive straight through the big toe on flat ground—strong calves absorb impact before it reaches the knee.',
+                  [
+                    { name: 'Bent-Knee Soleus Raises', cue: 'Soft 20° knee bend to target deep soleus shock absorbers.' },
+                    { name: 'Seated Calf Raises', cue: 'Light controlled reps with 2s pause at top.' }
+                  ])
+              ]
+            }
+          ]
+        };
+
+        if (subId === 'k_stage2') return {
+          title: 'Stage 2: Alignment & Eccentric Control',
+          duration: '~28 min', stageBadge: 'Knee Rehab • Stage 2', guardrail,
+          pillars: [
+            { name: 'Eccentric Control', pct: 40, color: '#5EEAD4' },
+            { name: 'Hip-Knee Alignment', pct: 35, color: '#7DD3FC' },
+            { name: 'Shock Absorption', pct: 25, color: '#86EFAC' }
+          ],
+          objective: 'Build controlled single-leg lowering strength, reinforce vertical-shin tracking over the 2nd/3rd toe, and strengthen the posterior chain to offload the kneecap.',
+          blocks: [
+            {
+              name: '1. Controlled Eccentric & Isometric Loading',
+              exercises: [
+                exObj('rk2_step', 'Eccentric', 'Shallow Eccentric Step-Down (10–15cm Box)', 3, '10/side', '3s Lower', 60, null,
+                  'Tap opposite heel lightly to floor over 3 seconds while keeping stance knee tracking cleanly over 2nd/3rd toe.',
+                  [
+                    { name: 'Heel Tap from Low Step (5–8cm)', cue: 'Shallower range if knee feels tight; zero inward cave.' },
+                    { name: 'Assisted Counter Mini-Squat', cue: 'Hold kitchen counter/rack and lower slowly to 45–60°.' }
+                  ]),
+                exObj('rk2_span', 'Isometric', '60° Spanish Squat / Split Squat Isometric', 3, '35s', 'Isometric Hold', 60, 35,
+                  'Vertical shin loads the quads heavily while sparing the lateral meniscus from forward shear.',
+                  [
+                    { name: 'Wall Sit Isometric (60°)', cue: 'Press knees gently outward; breathe smoothly.' },
+                    { name: 'Shallow Split Squat Iso', target: '30s/leg', workSec: 30, cue: 'Keep front shin vertical and hover back knee comfortably.' }
+                  ])
+              ]
+            },
+            {
+              name: '2. Posterior Chain & Dynamic Stability',
+              exercises: [
+                exObj('rk2_bridge', 'Posterior', 'Single-Leg Glute Bridge', 3, '12/side', '2s Squeeze', 45, null,
+                  'Drive through the heel and squeeze glute at top—builds hip extension power to take load off the front of the knee.',
+                  [
+                    { name: 'Double-Leg Glute Bridge March', cue: 'Hold bridge high and alternate slow knee lifts.' },
+                    { name: 'Banded Hip Thrust', cue: 'Keep shins vertical and press knees out against band.' }
+                  ]),
+                exObj('rk2_monster', 'Hip Alignment', 'Banded Lateral Monster Walks', 3, '12/side', 'Controlled', 45, null,
+                  'Soft athletic stance, toes forward; step sideways without knees caving inward.',
+                  [
+                    { name: 'Banded Side-Lying Abduction', cue: 'Slow controlled lifts with 2s pause.' },
+                    { name: 'Standing Fire Hydrant Isometric', target: '25s/side', workSec: 25, cue: 'Press lifted knee gently into wall to fire stance glute.' }
+                  ]),
+                exObj('rk2_soleus', 'Shock Armor', 'Bent-Knee Soleus Raises', 3, '15', '2s Top / 3s Down', 45, null,
+                  'Keep knees softly bent 20–30° to build deep deceleration endurance.',
+                  [
+                    { name: 'Seated Calf Raise Machine', cue: 'Controlled tempo, zero bouncing.' },
+                    { name: 'Flat Double Calf Raises', cue: 'Straight-leg flat ground raises.' }
+                  ])
+              ]
+            }
+          ]
+        };
+
+        return {
+          title: 'Stage 3: Return-to-Pitch Prep',
+          duration: '~35 min', stageBadge: 'Knee Rehab • Stage 3', guardrail,
+          pillars: [
+            { name: 'Athletic Strength', pct: 45, color: '#5EEAD4' },
+            { name: 'Meniscus Stability', pct: 35, color: '#7DD3FC' },
+            { name: 'Aerobic Flush', pct: 20, color: '#86EFAC' }
+          ],
+          objective: 'Restore controlled deceleration, parallel squat capacity without deep meniscus compression, single-leg proprioception, and pain-free aerobic flushing.',
+          blocks: [
+            {
+              name: '1. Pain-Free Athletic Strength',
+              exercises: [
+                exObj('rk3_lunge', 'Strength', 'Short-Arc Reverse Lunges (Vertical Shin)', 3, '8/side', '3s Down', 60, null,
+                  'Step back smoothly and keep front shin vertical—builds pitch deceleration control in a pain-free arc.',
+                  [
+                    { name: 'Shallow Rear-Foot Elevated Split Squat', cue: 'Use low step behind you; stop well above 90°.' },
+                    { name: 'TRX / Wall-Assisted Reverse Lunge', cue: 'Light hand support to dial in perfect knee tracking.' }
+                  ]),
+                exObj('rk3_box', 'Strength', 'Tempo Box Squat to Parallel (Zero Bounce)', 3, '10', '3s Down / 1s Pause', 75, null,
+                  'Sit back to a bench/box at parallel (never below 90°), pause 1s without relaxing, and drive up cleanly.',
+                  [
+                    { name: 'Light Goblet Box Squat', cue: 'Hold light dumbbell at chest; control descent to box.' },
+                    { name: 'Leg Press Controlled (90° Max)', cue: 'Feet high on sled to keep shins vertical; stop at 90°.' }
+                  ])
+              ]
+            },
+            {
+              name: '2. Proprioception & Synovial Flush',
+              exercises: [
+                exObj('rk3_bal', 'Stability', 'Single-Leg Balance + Clock Reach', 3, '30s/side', 'Controlled Reach', 45, 30,
+                  'Soft stance knee over 2nd/3rd toe; tap opposite foot gently to 12, 3, 6, and 9 o’clock without twisting.',
+                  [
+                    { name: 'Barefoot Single-Leg Stance (Eyes Open)', cue: 'Focus on tripod foot contact and steady knee alignment.' },
+                    { name: 'Pillow / Pad Balance Hold', cue: 'Adds gentle instability to wake up knee stabilizers.' }
+                  ]),
+                exObj('rk3_bike', 'Aerobic Flush', 'High-Cadence Bike Synovial Flush', 1, '15m', '85–95 rpm Easy', 60, 900,
+                  'Low resistance, smooth high cadence—pumps fresh blood and synovial fluid through the knee while building pain-free stamina.',
+                  [
+                    { name: 'Elliptical Easy Spin (15m)', cue: 'Zero-impact smooth rhythmic stride.' },
+                    { name: 'Flat Brisk Walk (15m)', cue: 'Short quick stride in cushioned trainers.' }
+                  ])
+              ]
+            }
+          ]
+        };
+      }
+
+      /* ---------------- OTHER RECOVERY BODY PARTS ---------------- */
+      if (secKey === 'recovery_ankle') {
+        if (subId === 'an_load') return {
+          title: 'Ankle & Achilles: Tendon Load & Iso',
+          duration: '~20 min', stageBadge: 'Ankle Rehab',
+          pillars: [{ name: 'Tendon Load', pct: 55, color: '#5EEAD4' }, { name: 'Shin Balance', pct: 25, color: '#7DD3FC' }, { name: 'Ankle Control', pct: 20, color: '#86EFAC' }],
+          objective: 'Stimulate Achilles tendon remodeling with heavy-slow/isometric holds while balancing shin and lateral ankle stabilizers.',
+          blocks: [{
+            name: 'Achilles & Ankle Armor',
+            exercises: [
+              exObj('ra_iso', 'Isometric', 'Heavy Slow / Iso Calf Hold', 3, '45s', 'Isometric Hold', 60, 45, 'Hold mid-range calf raise steadily on flat ground; builds Achilles load tolerance.', [{ name: 'Seated Isometric Calf Hold', cue: 'Same 45s hold with knees bent.' }]),
+              exObj('ra_sol', 'Tendon Load', 'Bent-Knee Soleus Raises', 3, '16', '2s Top / 3s Down', 45, null, 'Knees bent 25° throughout; deep Achilles and soleus resilience.', [{ name: 'Seated Calf Raise Machine', cue: 'Smooth controlled tempo.' }]),
+              exObj('ra_tib', 'Shin Balance', 'Wall-Supported Tibialis Raises', 3, '20', '2s Hold / 3s Down', 45, null, 'Cushion heels on mat/carpet; pull toes high toward shins.', [{ name: 'Seated Band Tib Raises', cue: 'Zero heel pressure.' }]),
+              exObj('ra_ev', 'Stability', 'Banded Ankle Eversion & Inversion', 2, '15/dir', 'Slow Control', 30, null, 'Isolate ankle movement without rotating the shin.', [{ name: 'Slow Controlled Ankle Circles', cue: 'Full pain-free range.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Ankle & Achilles: Stability & Mobility',
+          duration: '~15 min', stageBadge: 'Ankle Rehab',
+          pillars: [{ name: 'Mobility', pct: 45, color: '#5EEAD4' }, { name: 'Proprioception', pct: 35, color: '#7DD3FC' }, { name: 'Eccentric', pct: 20, color: '#86EFAC' }],
+          objective: 'Restore ankle dorsiflexion, single-leg balance, and smooth eccentric heel control.',
+          blocks: [{
+            name: 'Mobility & Control',
+            exercises: [
+              exObj('ra_ktw', 'Mobility', 'Knee-to-Wall Ankle Dorsiflexion', 2, '12/side', '2s Front Hold', 30, null, 'Heel glued down; glide knee over 2nd/3rd toes.', [{ name: 'Half-Kneeling Ankle Rocks', cue: 'Gentle forward lean.' }]),
+              exObj('ra_bal', 'Proprioception', 'Single-Leg Balance Alphabet', 2, '30s/side', 'Barefoot Control', 30, 30, 'Stand on one foot and trace A–Z with opposite toe.', [{ name: 'Single-Leg Stance Eyes Open', cue: 'Focus on tripod foot.' }]),
+              exObj('ra_ecc', 'Eccentric', 'Slow Eccentric Heel Lowers', 3, '12', '4s Lower', 45, null, 'Rise with two feet, lower slowly over 4s on flat ground.', [{ name: 'Double-Leg Tempo Calf Raises', cue: '3s slow lowering.' }])
+            ]
+          }]
+        };
+      }
+
+      if (secKey === 'recovery_foot_shin') {
+        if (subId === 'fs_armor') return {
+          title: 'Foot & Shin: Shin Splint & Soleus Armor',
+          duration: '~18 min', stageBadge: 'Foot & Shin Rehab',
+          pillars: [{ name: 'Shin Armor', pct: 50, color: '#5EEAD4' }, { name: 'Soleus Load', pct: 50, color: '#7DD3FC' }],
+          objective: 'Build front-shin and deep-calf shock absorption to eliminate shin splints and protect the forefoot.',
+          blocks: [{
+            name: 'Lower-Leg Armor',
+            exercises: [
+              exObj('rfs_tib', 'Shin Armor', 'Wall-Supported Tibialis Raises', 3, '20', '2s Hold / 3s Down', 45, null, 'Stand on carpet/mat to cushion heels; clean burn down front of shins.', [{ name: 'Bodyweight Seated Tib Raises', target: '25', cue: 'Zero heel pressure.' }]),
+              exObj('rfs_sol', 'Soleus Load', 'Bent-Knee Soleus Raises', 3, '18', '2s Top / 3s Down', 45, null, 'Keep knees bent 20–30° on flat ground.', [{ name: 'Seated Calf Raise Machine', cue: 'Light controlled reps.' }]),
+              exObj('rfs_wtib', 'Shin Armor', 'Seated Weighted / Band Tib Raises', 3, '15', 'Controlled', 45, null, 'Pinch light DB between feet or loop band over toes.', [{ name: 'High-Rep Seated Tib Raises', target: '25', cue: '1s squeeze at top.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Foot & Shin: Barefoot Plantar Reset',
+          duration: '~10 min', stageBadge: 'Foot & Shin Rehab',
+          pillars: [{ name: 'Plantar Release', pct: 40, color: '#5EEAD4' }, { name: 'Arch Strength', pct: 40, color: '#7DD3FC' }, { name: 'Mobility', pct: 20, color: '#86EFAC' }],
+          objective: 'Decompress the plantar fascia and wake up intrinsic arch suspension muscles barefoot.',
+          blocks: [{
+            name: 'Barefoot Reset',
+            exercises: [
+              exObj('rfs_roll', 'Release', 'Seated Mid-Arch Roll', 2, '60s/foot', 'Gentle Seated', 15, 60, 'Roll soft middle arch only; avoid grinding sore balls of feet.', [{ name: 'Manual Thumb Arch Massage', cue: 'Knead mid-arch gently.' }]),
+              exObj('rfs_sf', 'Arch Strength', 'Short-Foot Arch Domings', 2, '10', '5s Hold', 20, 5, 'Draw base of big toe toward heel without curling toes.', [{ name: 'Seated Towel Scrunches', target: '15', cue: 'Scrunch towel barefoot.' }]),
+              exObj('rfs_ty', 'Control', 'Toe Yoga', 2, '10', 'Slow Control', 15, null, 'Lift big toe while 4 toes stay down, then switch.', [{ name: 'Toe Spreads', cue: 'Spread all 5 toes wide.' }]),
+              exObj('rfs_circ', 'Mobility', 'Slow Ankle Circles', 1, '10/dir', 'Full Range', 15, null, 'Smooth pain-free circles with big toe.', [{ name: 'Ankle Alphabet', cue: 'Trace A–Z.' }])
+            ]
+          }]
+        };
+      }
+
+      if (secKey === 'recovery_hip_groin') {
+        if (subId === 'hg_armor') return {
+          title: 'Hip & Groin: Adductor & Glute Armor',
+          duration: '~20 min', stageBadge: 'Hip & Groin Rehab',
+          pillars: [{ name: 'Adductor Strength', pct: 45, color: '#5EEAD4' }, { name: 'Glute Stability', pct: 55, color: '#7DD3FC' }],
+          objective: 'Bulletproof the groin and lateral hip to stabilize cutting, deceleration, and knee alignment.',
+          blocks: [{
+            name: 'Groin & Glute Stability',
+            exercises: [
+              exObj('rhg_cop', 'Adductor', 'Short-Lever Copenhagen Plank', 3, '20s/side', 'Isometric Hold', 45, 20, 'Top knee resting on bench; keep hips stacked straight.', [{ name: 'Side-Lying Adductor Lift', target: '15/side', workSec: null, cue: 'Lift bottom leg cleanly.' }]),
+              exObj('rhg_sqz', 'Adductor', 'Adductor Ball Squeeze Isometric', 3, '20s', '70% Squeeze', 30, 20, 'Squeeze pillow/ball between knees while lying on back.', [{ name: 'Seated Pillow Squeeze', cue: 'Steady 20s squeeze.' }]),
+              exObj('rhg_clam', 'Glute Med', 'Banded Clamshells', 3, '15/side', '2s Top', 45, null, 'Keep pelvis stacked without rolling backward.', [{ name: 'Side-Lying Wall Hip Abduction', cue: 'Slide heel up wall.' }]),
+              exObj('rhg_brg', 'Glute Max', 'Glute Bridge March', 3, '12', 'Controlled', 45, null, 'Hold hips level while alternating slow knee lifts.', [{ name: 'Double-Leg Glute Bridge', cue: '2s squeeze at top.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Hip & Groin: Hip Capsule Flow',
+          duration: '~15 min', stageBadge: 'Hip & Groin Rehab',
+          pillars: [{ name: 'Hip Rotation', pct: 55, color: '#5EEAD4' }, { name: 'Decompression', pct: 45, color: '#FDA4AF' }],
+          objective: 'Unlock internal/external hip rotation to take rotational torque off your knees and lower back.',
+          blocks: [{
+            name: 'Capsule Mobility',
+            exercises: [
+              exObj('rhg_90', 'Mobility', '90/90 Hip Switches', 2, '10', 'Controlled', 30, null, 'Sit tall and rotate both knees smoothly side-to-side.', [{ name: 'Supported 90/90 Switches', cue: 'Hands behind for support.' }]),
+              exObj('rhg_fig4', 'Decompression', 'Supine Figure-4 Glute Stretch', 2, '45s/side', 'Relaxed Hold', 15, 45, 'Breathe slowly and let outer hip relax.', [{ name: 'Seated Figure-4 Lean', cue: 'Hinge gently forward.' }]),
+              exObj('rhg_wgs', 'Mobility', 'World’s Greatest Stretch', 2, '6/side', 'Slow Flow', 30, null, 'Lunge, drop elbow inside front foot, rotate chest open.', [{ name: 'Half-Kneeling Hip Flexor Stretch', target: '40s/side', workSec: 40, cue: 'Squeeze back glute gently.' }])
+            ]
+          }]
+        };
+      }
+
+      if (secKey === 'recovery_hamstring') {
+        if (subId === 'hm_load') return {
+          title: 'Hamstring: Tendon Load & Eccentric',
+          duration: '~20 min', stageBadge: 'Hamstring Rehab',
+          pillars: [{ name: 'Isometric Load', pct: 40, color: '#5EEAD4' }, { name: 'Eccentric', pct: 60, color: '#7DD3FC' }],
+          objective: 'Build pain-free isometric and eccentric hamstring capacity for sprinting and deceleration.',
+          blocks: [{
+            name: 'Posterior Chain Loading',
+            exercises: [
+              exObj('rhm_iso', 'Isometric', 'Isometric Heel-Dig Bridge', 3, '30s', 'Isometric Hold', 45, 30, 'Heels further out from glutes; dig heels down and hold hips slightly off floor.', [{ name: 'Short-Range Glute Bridge Hold', cue: 'Heels closer if sensitive.' }]),
+              exObj('rhm_walk', 'Eccentric', 'Glute-Ham Walkouts', 3, '6', 'Slow Steps', 60, null, 'Bridge up, take small heel steps out and back while keeping hips high.', [{ name: 'Supine Towel Hamstring Slides', cue: 'Control extension slowly.' }]),
+              exObj('rhm_rdl', 'Eccentric', 'Slow Single-Leg RDL (BW / Light)', 3, '8/side', '3s Lower', 45, null, 'Hinge at hips with soft stance knee; feel clean hamstring tension.', [{ name: 'Kickstand RDL (Light DB)', cue: 'Back toe on floor for balance.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Hamstring: Glide & Recovery',
+          duration: '~12 min', stageBadge: 'Hamstring Rehab',
+          pillars: [{ name: 'Nerve Glide', pct: 45, color: '#5EEAD4' }, { name: 'Tissue Flush', pct: 55, color: '#FDA4AF' }],
+          objective: 'Calm neural tension and restore smooth hamstring length without aggressive yanking.',
+          blocks: [{
+            name: 'Gentle Recovery',
+            exercises: [
+              exObj('rhm_floss', 'Nerve Glide', 'Seated Sciatic Nerve Floss', 2, '10/side', 'Gentle Glide', 20, null, 'Extend knee while looking slightly up, then flex back smoothly.', [{ name: 'Supine Hamstring Pointers', cue: 'Gentle point/flex.' }]),
+              exObj('rhm_str', 'Mobility', 'Supine Strap Hamstring Stretch', 2, '45s/side', 'Mild Tension', 15, 45, 'Keep stretch mild (3/10) and breathe deeply.', [{ name: 'Standing Heel-Up Hinge', cue: 'Flat back, gentle lean.' }]),
+              exObj('rhm_flush', 'Flush', 'Easy Soft-Tissue / Foam Flush', 1, '2m', 'Light Pressure', 15, 120, 'Light sweeping passes to boost local blood flow.', [{ name: '5-Min Easy Walk', target: '5m', workSec: 300, cue: 'Relaxed stride.' }])
+            ]
+          }]
+        };
+      }
+
+      if (secKey === 'recovery_back_core') {
+        if (subId === 'bc_big3') return {
+          title: 'Lower Back & Core: McGill Big 3',
+          duration: '~18 min', stageBadge: 'Back & Core Rehab',
+          pillars: [{ name: 'Spinal Stiffness', pct: 60, color: '#5EEAD4' }, { name: 'Anti-Rotation', pct: 40, color: '#7DD3FC' }],
+          objective: 'Build 360° trunk endurance around a neutral spine with zero breath-holding or head pressure.',
+          blocks: [{
+            name: 'McGill Stability Protocol',
+            exercises: [
+              exObj('rbc_curl', 'Core', 'Modified McGill Curl-Up', 3, '8', '8s Hold', 45, null, 'Hands under lower back, one knee bent; lift head/shoulders 1 inch while breathing.', [{ name: 'Dead Bug Iso Press', cue: 'Press hands gently into knees.' }]),
+              exObj('rbc_side', 'Stability', 'Side Plank Hold', 2, '30s/side', 'Isometric Hold', 45, 30, 'Stack hips and shoulders; breathe steadily.', [{ name: 'Kneeling Side Plank', cue: 'Shorter lever, same clean line.' }]),
+              exObj('rbc_bird', 'Stability', 'Slow Bird-Dog', 3, '8/side', '5s Hold', 45, null, 'Extend opposite arm and leg without arching lower back.', [{ name: 'Quadruped Arm/Leg Slides', cue: 'Keep toes/hand gliding on floor.' }]),
+              exObj('rbc_dbug', 'Anti-Ext', 'Dead Bug (Slow Exhale)', 3, '10/side', 'Slow Exhale', 45, null, 'Head flat on floor; exhale as opposite limbs extend.', [{ name: 'Heel Taps Supine', cue: 'Keep lower back gently pressed down.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Lower Back & Core: Decompression',
+          duration: '~12 min', stageBadge: 'Back & Core Rehab',
+          pillars: [{ name: 'Decompression', pct: 60, color: '#5EEAD4' }, { name: 'Breathwork', pct: 40, color: '#FDA4AF' }],
+          objective: 'Unload lumbar stiffness and down-regulate nervous system tension.',
+          blocks: [{
+            name: 'Decompression Flow',
+            exercises: [
+              exObj('rbc_cat', 'Mobility', 'Slow Cat-Cow Flow', 2, '10', 'Breath-Synced', 20, null, 'Move segment by segment with smooth inhales and exhales.', [{ name: 'Pelvic Tilts Supine', cue: 'Gentle lumbar rock.' }]),
+              exObj('rbc_child', 'Decompression', 'Child’s Pose Lat Stretch', 2, '45s', 'Deep Breathing', 15, 45, 'Walk hands slightly left/right to open lats and lower back.', [{ name: 'Knees-to-Chest Hug', cue: 'Gentle rock side-to-side.' }]),
+              exObj('rbc_9090', 'Breathwork', '90/90 Diaphragmatic Breathing', 1, '3m', '4s In / 6s Out', 15, 180, 'Calves resting on chair/bench; long slow exhales to drop tension.', [{ name: 'Supine Box Breathing', cue: '4-4-4-4 calm rhythm.' }])
+            ]
+          }]
+        };
+      }
+
+      if (secKey === 'recovery_full_body') {
+        if (subId === 'fb_flow') return {
+          title: 'Full Body: Active Blood Flow',
+          duration: '~25 min', stageBadge: 'Full Body Flush',
+          pillars: [{ name: 'Blood Flow', pct: 55, color: '#5EEAD4' }, { name: 'Mobility', pct: 45, color: '#86EFAC' }],
+          objective: 'Flush soreness across the entire body with Zone 1 blood flow and full-body joint mobility.',
+          blocks: [{
+            name: 'Flush & Mobilize',
+            exercises: [
+              exObj('rfb_z1', 'Blood Flow', '15-Min Zone 1 Bike / Easy Walk', 1, '15m', 'Easy Nasal Pace', 30, 900, 'Conversational effort—should leave you feeling fresher than when you started.', [{ name: 'Easy Rowing (15m)', cue: 'Light 18 spm rhythm.' }]),
+              exObj('rfb_open', 'Thoracic', 'Thoracic Open Books', 2, '8/side', 'Slow Exhale', 20, null, 'Side-lying, knees stacked; open top arm smoothly across.', [{ name: 'Thread the Needle', cue: 'Gentle upper-back rotation.' }]),
+              exObj('rfb_90', 'Hips', '90/90 Hip Flow', 2, '10', 'Controlled', 20, null, 'Smooth side-to-side hip switches.', [{ name: 'Supine Figure-4', target: '45s/side', workSec: 45, cue: 'Relaxed glute stretch.' }]),
+              exObj('rfb_roll', 'Feet', 'Seated Mid-Arch Roll', 1, '60s/foot', 'Gentle', 15, 60, 'Soft middle arch decompression.', [{ name: 'Thumb Arch Massage', cue: 'Manual kneading.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Full Body: CNS Reset',
+          duration: '~12 min', stageBadge: 'CNS Recovery',
+          pillars: [{ name: 'Parasympathetic', pct: 55, color: '#5EEAD4' }, { name: 'Static Release', pct: 45, color: '#FDA4AF' }],
+          objective: 'Drop stress hormones, calm tension headaches, and prepare your nervous system for quality sleep.',
+          blocks: [{
+            name: 'Down-Regulation',
+            exercises: [
+              exObj('rfb_box', 'Breathwork', '4-4-4-4 Box Breathing', 1, '4m', '4s In/Hold/Out/Hold', 15, 240, 'Inhale 4s, hold 4s, exhale 4s, hold 4s—relaxes jaw, neck, and traps.', [{ name: '4-6 Extended Exhale Breathing', cue: '4s nasal inhale, 6s slow exhale.' }]),
+              exObj('rfb_stat', 'Decompression', 'Full-Body Static Decompression', 1, '6m', '2m/area', 15, 360, 'Spend 2 mins each on chest doorway opener, hip flexors, and calves.', [{ name: 'Legs Up the Wall', cue: 'Rest legs vertically for 5–6 mins.' }])
+            ]
+          }]
+        };
+      }
+
+      /* ---------------- CARDIO & ENDURANCE FOCUS ---------------- */
+      if (secKey === 'cardio') {
+        if (subId === 'c_zone2') return {
+          title: 'Zone 2 Aerobic Base',
+          duration: `~${z2Mins + 5} min`, stageBadge: 'Cardio • Base',
+          pillars: [{ name: 'Aerobic Base', pct: 80, color: '#7DD3FC' }, { name: 'Nasal Control', pct: 20, color: '#5EEAD4' }],
+          objective: 'Expand capillary density and mitochondrial endurance so you stay sharp late into 5-a-side games without joint pounding.',
+          blocks: [{
+            name: 'Steady Zone 2 Engine',
+            exercises: [
+              exObj('cd_z2', 'Endurance', impact ? `Zone 2 Bike / Easy Jog (${z2Mins}m)` : `Steady Bike / Incline Walk (${z2Mins}m)`, 1, `${z2Mins}m`, '65–75% Max HR', 60, z2Mins * 60,
+                'Conversational pace—keep cadence smooth and breathing relaxed.',
+                [
+                  { name: `Rowing Machine Zone 2 (${z2Mins}m)`, cue: 'Steady 18–22 spm.' },
+                  { name: `Cross-Trainer Zone 2 (${z2Mins}m)`, cue: 'Zero-impact steady rhythm.' }
+                ]),
+              exObj('cd_cool', 'Recovery', '5-Min Nasal Cooldown', 1, '5m', 'Easy Spin / Walk', 30, 300, 'Bring heart rate down smoothly before stepping off.', [{ name: 'Seated 4-6 Breathing', target: '3m', workSec: 180, cue: 'Long calm exhales.' }])
+            ]
+          }]
+        };
+        if (subId === 'c_vo2') return {
+          title: 'VO2max 3m / 2m Engine',
+          duration: '~30 min', stageBadge: 'Cardio • VO2max',
+          pillars: [{ name: 'VO2max', pct: 70, color: '#7DD3FC' }, { name: 'Vascular Ramp', pct: 30, color: '#86EFAC' }],
+          objective: 'Raise your aerobic ceiling (stroke volume & oxygen uptake) with zero-impact high-output intervals.',
+          blocks: [{
+            name: 'Warm-Up & VO2max Intervals',
+            exercises: [
+              exObj('cd_v_w', 'Warm-Up', '5-Min Gradual HR Ramp', 1, '5m', 'Easy Zone 1→2', 60, 300, 'Gradual warm-up prevents sudden blood pressure spikes and headaches.', [{ name: 'Easy Rower Ramp (5m)', cue: 'Smooth gradual build.' }]),
+              exObj('cd_v_int', 'VO2max', '3-Min Hard / 2-Min Easy Intervals', 4, '3m', 'RPE 8 • Steady Exhale', 120, 180, 'Bike, Rower, or Incline Treadmill—push strong sustainable output, spin easy on rest.', [
+                { name: '4-Min Hard / 3-Min Easy (Norwegian 4×4)', sets: 4, target: '4m', workSec: 240, restSec: 180, cue: 'Classic VO2max builder.' },
+                { name: 'SkiErg 3m / 2m Intervals', cue: 'Zero lower-limb load.' }
+              ])
+            ]
+          }]
+        };
+        if (subId === 'c_rsa') return {
+          title: '5-a-Side Repeated Sprint Ability',
+          duration: '~25 min', stageBadge: 'Cardio • RSA',
+          pillars: [{ name: 'Sprint Repeatability', pct: 65, color: '#7DD3FC' }, { name: 'HR Recovery', pct: 35, color: '#5EEAD4' }],
+          objective: 'Train rapid recovery between explosive bursts—exact match for 5-a-side football shifts.',
+          blocks: [{
+            name: 'RSA Conditioning',
+            exercises: [
+              exObj('cd_r_w', 'Warm-Up', '5-Min Easy Bike / Walk', 1, '5m', 'Zone 1', 60, 300, 'Smooth nasal breathing warm-up.', [{ name: 'Easy Rower (5m)', cue: 'Light strokes.' }]),
+              exObj('cd_r_int', 'RSA', impact ? 'Turf 20m Shuttle / Bike 15s ON / 30s OFF' : 'Bike / Rower 15s Hard / 30s Easy', 10, '15s', 'Fast Burst / Easy Spin', 30, 15, 'Exhale sharply on effort; drop shoulders and recover breath on rest.', [
+                { name: '15s Hard / 15s Easy (Advanced)', restSec: 15, cue: 'High-density pitch conditioning.' },
+                { name: 'Elliptical 15s / 30s Sprints', cue: 'Zero-impact burst intervals.' }
+              ])
+            ]
+          }]
+        };
+        return {
+          title: 'Active Flush & Nasal Breathing',
+          duration: '~20 min', stageBadge: 'Cardio • Flush',
+          pillars: [{ name: 'Active Recovery', pct: 65, color: '#7DD3FC' }, { name: 'Breath Control', pct: 35, color: '#5EEAD4' }],
+          objective: 'Clear leg heaviness and improve CO2 tolerance on rest or low-energy days.',
+          blocks: [{
+            name: 'Flush & Breath',
+            exercises: [
+              exObj('cd_f_walk', 'Flush', '15-Min Nasal-Only Walk / Spin', 1, '15m', 'Zone 1 Easy', 30, 900, 'Keep mouth closed and cadence relaxed.', [{ name: 'Easy Elliptical (15m)', cue: 'Zero impact.' }]),
+              exObj('cd_f_br', 'Breathwork', '5-Min 4-6 Cadence Breathing', 1, '5m', '4s In / 6s Out', 15, 300, 'Long slow exhales to lower resting heart rate.', [{ name: 'Box Breathing 4-4-4-4', cue: 'Calm focus.' }])
+            ]
+          }]
+        };
+      }
+
+      /* ---------------- POWER & STRENGTH FOCUS ---------------- */
+      if (secKey === 'power') {
+        if (subId === 'p_ballistic') return {
+          title: 'Ballistic & Rotational Power',
+          duration: '~25 min', stageBadge: 'Power • CNS',
+          pillars: [{ name: 'Ballistic Power', pct: 60, color: '#FDBA74' }, { name: 'Rotational Force', pct: 40, color: '#86EFAC' }],
+          objective: 'Develop fast-twitch explosiveness and rotational hip snap while keeping knees safe and breathing crisp.',
+          blocks: [{
+            name: 'Fresh CNS Power',
+            exercises: [
+              exObj('pw_horiz', 'Power', impact ? 'Controlled Broad Jumps (Soft Stick)' : 'Explosive Incline Plyo Push-Ups', 3, '6', 'Max Intent', 60, null, 'Exhale sharply on every rep; zero joint pounding.', [
+                { name: 'Light KB / DB Hip-Snap Swings', target: '8', cue: 'Explosive hip drive.' },
+                { name: 'Fast Cable Chest Press', target: '8', cue: 'Punch out fast, control back.' }
+              ]),
+              exObj('pw_slam', 'Rotational', slam ? 'Dead-Weight Overhead / Rotational Slams' : 'Explosive Cable Rotational Chops', 3, '8', '100% Speed', 60, null, 'Pivot back heel on rotational reps so knee never twists—or slam straight down.', [
+                { name: 'Straight-Down Overhead Slams', cue: 'Zero knee twist.' },
+                { name: 'Cable Straight-Arm Pulldown Slams', target: '10', cue: 'Smooth rope slam.' }
+              ])
+            ]
+          }]
+        };
+        if (subId === 'p_force') return {
+          title: 'Lower-Limb Force & Armor',
+          duration: '~25 min', stageBadge: 'Power • Tendon',
+          pillars: [{ name: 'Tendon Force', pct: 55, color: '#FDBA74' }, { name: 'Shin & Calf', pct: 45, color: '#5EEAD4' }],
+          objective: 'Build resilient knees, shins, and calves capable of absorbing and returning high pitch forces.',
+          blocks: [{
+            name: 'Ground-Up Force',
+            exercises: [
+              exObj('pw_wall', 'Isometric', 'Wall Sit Isometric', 3, `${wallSec}s`, 'Isometric Hold', 60, wallSec, 'Vertical shins, knees over 2nd/3rd toes, steady breathing.', [{ name: 'Spanish Squat Iso', cue: 'Band behind knees.' }]),
+              exObj('pw_tib', 'Shin Armor', 'Wall-Supported Tibialis Raises', 3, '20', '2s Hold / 3s Down', 45, null, 'Cushion heels on mat/carpet.', [{ name: 'Seated Weighted Tib Raises', target: '15', cue: 'Zero heel pressure.' }]),
+              exObj('pw_calf', 'Calf Force', 'Straight-Leg Double Calf Raises', 3, '18', '2s Top / 3s Down', 45, null, 'Drive straight through big toe.', [{ name: 'Bent-Knee Soleus Raises', cue: 'Deep calf focus.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Anti-Rotation Core & Strength',
+          duration: '~20 min', stageBadge: 'Power • Core',
+          pillars: [{ name: 'Anti-Rotation', pct: 55, color: '#FDBA74' }, { name: 'Hip Stability', pct: 45, color: '#7DD3FC' }],
+          objective: 'Lock in trunk stiffness so power transfers cleanly through your hips without energy leaks.',
+          blocks: [{
+            name: 'Athletic Core',
+            exercises: [
+              exObj('pw_pal', 'Core', 'Cable Pallof Press', 3, '10/side', '2s Hold Out', 45, null, 'Resist twisting; exhale on every press.', [{ name: 'Cable Anti-Rotation Iso Hold', target: '25s/side', workSec: 25, cue: 'Hold steady.' }]),
+              exObj('pw_side', 'Hip Stability', 'Side Plank Hip Hold', 2, '35s/side', 'Isometric Hold', 45, 35, 'Hips stacked straight; fires glute medius.', [{ name: 'Copenhagen Plank (Short Lever)', target: '20s/side', workSec: 20, cue: 'Groin + core.' }]),
+              exObj('pw_dbug', 'Core', 'Dead Bug (Slow Exhale)', 3, '10/side', 'Controlled', 45, null, 'Keep head flat and exhale smoothly.', [{ name: 'Hollow Body Hold (Tucked)', target: '25s', workSec: 25, cue: 'Lower back glued down.' }])
+            ]
+          }]
+        };
+      }
+
+      /* ---------------- MOBILITY & JOINT HEALTH FOCUS ---------------- */
+      if (secKey === 'mobility') {
+        if (subId === 'm_lower') return {
+          title: 'Lower-Body Athletic Flow',
+          duration: '~18 min', stageBadge: 'Mobility • Lower',
+          pillars: [{ name: 'Ankle & Hip', pct: 60, color: '#FDA4AF' }, { name: 'Decompression', pct: 40, color: '#5EEAD4' }],
+          objective: 'Open ankles, hips, and arches so your squat, stride, and deceleration mechanics stay effortless.',
+          blocks: [{
+            name: 'Lower-Body Flow',
+            exercises: [
+              exObj('mb_ank', 'Ankle', 'Knee-to-Wall Ankle Mobilization', 2, '12/side', 'Slow Glide', 20, null, 'Heel down, knee over 2nd/3rd toe.', [{ name: 'Half-Kneeling Ankle Rocks', cue: '2s hold front.' }]),
+              exObj('mb_90', 'Hip', '90/90 Hip Switches', 2, '10', 'Controlled', 20, null, 'Smooth rotation side-to-side.', [{ name: 'Supine Figure-4', target: '45s/side', workSec: 45, cue: 'Relaxed stretch.' }]),
+              exObj('mb_roll', 'Foot', 'Seated Mid-Arch Roll', 2, '60s/foot', 'Gentle', 15, 60, 'Soft middle arch only.', [{ name: 'Thumb Arch Massage', cue: 'Manual kneading.' }])
+            ]
+          }]
+        };
+        if (subId === 'm_hip_t') return {
+          title: 'Hip & Thoracic Unlock',
+          duration: '~18 min', stageBadge: 'Mobility • Spine',
+          pillars: [{ name: 'Thoracic', pct: 50, color: '#FDA4AF' }, { name: 'Hip Capsule', pct: 50, color: '#7DD3FC' }],
+          objective: 'Release upper-back stiffness (great for preventing neck/trap tension) and open tight hip flexors.',
+          blocks: [{
+            name: 'Upper & Hip Unlock',
+            exercises: [
+              exObj('mb_open', 'Thoracic', 'Thoracic Open Books', 2, '8/side', 'Slow Exhale', 20, null, 'Follow moving hand with eyes; relax jaw and neck.', [{ name: 'Thread the Needle', cue: 'Gentle rotation.' }]),
+              exObj('mb_wgs', 'Full Flow', 'World’s Greatest Stretch', 2, '6/side', 'Slow Flow', 30, null, 'Lunge, elbow down, rotate open smoothly.', [{ name: 'Half-Kneeling Hip Flexor + Reach', target: '40s/side', workSec: 40, cue: 'Squeeze back glute.' }]),
+              exObj('mb_cat', 'Spine', 'Slow Cat-Cow + Child’s Pose', 2, '10', 'Breath-Synced', 20, null, 'Decompress spine and shoulders.', [{ name: 'Wall Angels', cue: 'Lightly glide arms up wall.' }])
+            ]
+          }]
+        };
+        return {
+          title: 'Daily 5-Min Barefoot Armor',
+          duration: '~5 min', stageBadge: 'Mobility • Daily',
+          pillars: [{ name: 'Foot Control', pct: 60, color: '#FDA4AF' }, { name: 'Plantar Release', pct: 40, color: '#5EEAD4' }],
+          objective: 'Quick daily barefoot maintenance to build arch suspension and ankle lubrication.',
+          blocks: [{
+            name: 'Barefoot Checklist',
+            exercises: [
+              exObj('mb_f1', 'Release', 'Mid-Arch Roll', 1, '60s/foot', 'Gentle', 10, 60, 'Soft middle arch only.', [{ name: 'Thumb Massage', cue: 'No equipment.' }]),
+              exObj('mb_f2', 'Arch', 'Short-Foot Arch Domings', 2, '10', '5s Hold', 15, 5, 'Draw big-toe base toward heel.', [{ name: 'Towel Scrunches', target: '15', cue: 'Barefoot.' }]),
+              exObj('mb_f3', 'Control', 'Toe Yoga & Ankle Circles', 2, '10', 'Slow', 15, null, 'Big toe lift / little toes lift + full circles.', [{ name: 'Toe Spreads', cue: '3s wide hold.' }])
+            ]
+          }]
+        };
+      }
+
+      /* ---------------- FULL 12-WEEK PROGRAM (DEFAULT) ---------------- */
+      if (subId === 'sessionA') return {
+        title: 'Session A: Power & Lower-Limb Armor',
+        duration: '~40 min', stageBadge: `Week ${state.week} • ${getPhaseInfo(state.week).label}`,
+        pillars: [
+          { name: 'Explosive Power', pct: 40, color: '#86EFAC' },
+          { name: 'Tendon Armor', pct: 45, color: '#5EEAD4' },
+          { name: 'Plantar Prep', pct: 15, color: '#7DD3FC' }
+        ],
+        objective: 'Build fresh-CNS explosiveness while bulletproofing your knees, shins, and calves from the ground up.',
+        blocks: [
+          {
+            name: '1. Warm-Up & Plantar Prep',
+            exercises: [
+              exObj('a_arch_roll', 'Plantar Prep', slam ? 'Seated Slam Ball Mid-Arch Roll' : 'Dumbbell Handle Mid-Arch Roll', 2, '60s', 'Gentle Seated', 15, 60,
+                'Roll gently through the soft middle curve of your arch for 60s/foot. Avoid sore balls of feet.',
+                [
+                  { name: 'Frozen Water Bottle Roll', cue: 'Cools inflammation barefoot at home.' },
+                  { name: 'Manual Seated Thumb Massage', cue: 'Knead soft mid-arch with thumb.' }
+                ])
+            ]
+          },
+          {
+            name: '2. Explosive Power (Fresh CNS)',
+            exercises: [
+              exObj('a_horiz', 'Power', impact ? (p === 3 ? 'Double Broad Jumps' : 'Controlled Broad Jump (Soft Stick)') : 'Explosive Incline Plyo Push-Ups', 3, impact ? '4' : '6', 'Max Intent', 60, null,
+                impact ? 'Stick landing silently with knees over 2nd/3rd toes.' : 'Hands on bench; push off explosively on exhale. Zero knee impact.',
+                [
+                  { name: 'Light DB / KB Hip-Snap Swings', target: '8', cue: 'Explosive hip snap, zero knee pounding.' },
+                  { name: 'Fast Cable Chest Press', target: '8', cue: 'Punch forward fast on exhale.' }
+                ]),
+              exObj('a_slams', 'Power', slam ? 'Dead-Weight Slam Ball Slams' : 'Explosive Cable Rotational Chops', 3, '6/side', '100% Speed (6–8 kg)', 60, null,
+                'Exhale sharply on every slam. Pivot back heel on rotational reps—or switch to straight-down overhead slams.',
+                [
+                  { name: 'Straight-Down Overhead Slams (Zero Twist)', target: '8', cue: 'Zero knee twist and feels natural.' },
+                  { name: 'Explosive Cable Rotational Chops', target: '8/side', cue: 'Pivot back foot, snap cable diagonally.' }
+                ])
+            ]
+          },
+          {
+            name: '3. Ground-Up Joint Armor',
+            exercises: [
+              exObj('a_tib', 'Shin Armor', 'Wall-Supported Tibialis Raises', 3, p === 1 ? '20' : '22', '2s Hold / 3s Down', 45, null,
+                'Stand on carpet/mat/turf to cushion heels; pull toes high toward shins.',
+                [
+                  { name: 'Seated Weighted Tib Raises (DB)', target: '15', cue: 'Pinch 4–6 kg DB between feet.' },
+                  { name: 'Bodyweight Seated Tib Raises', target: '25', cue: 'Zero heel pressure.' }
+                ]),
+              exObj('a_calf', 'Calf Armor', 'Straight-Leg Double Calf Raises', 2, p === 1 ? '18' : '20', '2s Top / 3s Down', 45, null,
+                'Drive straight through the big toe on flat ground; full controlled lower.',
+                [
+                  { name: 'Bent-Knee Soleus Raises', cue: 'Knees bent 20–30° for deep calf.' },
+                  { name: 'Seated Calf Raise Machine', target: '15', cue: 'Slow controlled reps.' }
+                ]),
+              exObj('a_wallsit', 'Knee Armor', 'Wall Sit Isometric', 3, `${wallSec}s`, 'Isometric Hold', 60, wallSec,
+                'Shins vertical, push knees gently outward over 2nd/3rd toes. Breathe continuously.',
+                [
+                  { name: 'Spanish Squat Isometric', cue: 'Heavy band behind knees; vertical shins.' },
+                  { name: '45° Leg Extension Isometric', cue: 'Light load hold to calm patellar tendon.' }
+                ])
+            ]
+          }
+        ]
+      };
+
+      if (subId === 'sessionB') {
+        const wSec = p === 3 ? 180 : 15;
+        const rSec = p === 1 ? 45 : p === 2 ? 30 : 120;
+        const sets = p === 1 ? 8 : p === 2 ? 10 : 4;
+        return {
+          title: 'Session B: Engine & Core',
+          duration: '~35 min', stageBadge: `Week ${state.week} • ${getPhaseInfo(state.week).label}`,
+          pillars: [
+            { name: 'Endurance Engine', pct: 50, color: '#7DD3FC' },
+            { name: 'Core Stability', pct: 30, color: '#86EFAC' },
+            { name: 'Soleus Armor', pct: 20, color: '#5EEAD4' }
+          ],
+          objective: 'Build 5-a-side repeated sprint recovery alongside anti-rotation core stiffness and deep calf armor.',
+          blocks: [
+            {
+              name: '1. Vascular Ramp & Conditioning',
+              exercises: [
+                exObj('b_warmup', 'Warm-Up', '5-Min Easy Bike / Incline Walk', 1, '5m', 'Zone 1 Nasal', 60, 300, 'Gradual heart rate ramp before intervals.', [{ name: '5-Min Easy Rower', cue: '18–20 spm.' }]),
+                exObj('b_intervals', 'Endurance', impact ? 'Turf Shuttles / Tempo Runs' : 'Bike / Incline Treadmill Intervals', sets, `${wSec}s`, `${wSec}s ON / ${rSec}s OFF`, rSec, wSec,
+                  'Zero joint pounding: push strong output on work reps, spin easy on rest. Never hold your breath.',
+                  [
+                    { name: 'Rowing Machine Intervals', cue: 'Drive on exhale, recover smoothly.' },
+                    { name: 'Cross-Trainer Sprints', cue: 'Zero-impact high resistance.' }
+                  ])
+              ]
+            },
+            {
+              name: '2. Anti-Rotation Core & Soleus',
+              exercises: [
+                exObj('b_pallof', 'Core', 'Cable Pallof Press', 3, '10/side', '2s Hold Out', 45, null, 'Press straight out and resist twisting; smooth exhales.', [{ name: 'Dead Bug (Slow Exhale)', cue: 'Head flat on floor.' }]),
+                exObj('b_sideplank', 'Hip Stability', 'Side Plank Hip Hold', 2, p === 1 ? '30s/side' : '40s/side', 'Isometric Hold', 45, p === 1 ? 30 : 40, 'Stops right knee from caving inward during cuts.', [{ name: 'Banded Clamshells', target: '15/side', workSec: null, cue: 'Fires glute medius.' }]),
+                exObj('b_soleus', 'Soleus Armor', 'Bent-Knee Soleus Raises', 3, '18', '2s Top / 3s Down', 45, null, 'Knees bent 20–30° throughout.', [{ name: 'Seated Calf Raise Machine', target: '15', cue: 'Controlled tempo.' }])
+              ]
+            }
+          ]
+        };
+      }
+
+      if (subId === 'sessionC') return {
+        title: 'Session C: Zone 2 Base & Joint Flush',
+        duration: `~${z2Mins + 10} min`, stageBadge: `Week ${state.week} • ${getPhaseInfo(state.week).label}`,
+        pillars: [
+          { name: 'Zone 2 Base', pct: 65, color: '#7DD3FC' },
+          { name: 'Mobility & Flush', pct: 35, color: '#5EEAD4' }
+        ],
+        objective: 'Build capillary aerobic stamina and decompress your ankles, hips, and arches.',
+        blocks: [
+          {
+            name: '1. Zone 2 Aerobic Base',
+            exercises: [
+              exObj('c_z2', 'Endurance', impact ? `Easy Zone 2 Jog / Bike (${z2Mins}m)` : `Steady Bike / Incline Walk (${z2Mins}m)`, 1, `${z2Mins}m`, 'Conversational Zone 2', 60, z2Mins * 60,
+                'Steady 65–75% max HR—able to speak in full sentences.',
+                [
+                  { name: `Steady Rower Zone 2 (${z2Mins}m)`, cue: '18–22 spm smooth rhythm.' },
+                  { name: `Brisk Flat Walk (${z2Mins}m)`, cue: 'Cushioned trainers.' }
+                ])
+            ]
+          },
+          {
+            name: '2. Mobility & Joint Flush',
+            exercises: [
+              exObj('c_ankle', 'Mobility', 'Knee-to-Wall Ankle Mobilization', 2, '12/side', 'Slow Glide', 30, null, 'Heel down; glide knee over 2nd/3rd toes.', [{ name: 'Half-Kneeling Ankle Rocks', cue: '2s front hold.' }]),
+              exObj('c_hip90', 'Mobility', '90/90 Hip Switches', 2, '10', 'Controlled', 30, null, 'Rotate both knees smoothly side-to-side.', [{ name: 'Supine Figure-4 Stretch', target: '45s/side', workSec: 45, cue: 'Unloads tight hips.' }]),
+              exObj('c_flush', 'Flush', slam ? 'Seated Slam Ball Mid-Arch Roll' : 'Frozen Bottle Arch Roll', 2, '60s/foot', 'Relaxed', 15, 60, 'Roll soft mid-arch gently.', [{ name: 'Manual Thumb Massage', cue: 'No equipment.' }])
+            ]
+          }
+        ]
+      };
+
+      return {
+        title: 'Daily 5-Min Barefoot Home Armor',
+        duration: '~5 min', stageBadge: 'Daily Habit',
+        pillars: [{ name: 'Foot Suspension', pct: 60, color: '#86EFAC' }, { name: 'Plantar Release', pct: 40, color: '#5EEAD4' }],
+        objective: 'Quick daily barefoot foot & ankle maintenance—tick off once per day.',
+        blocks: [{
+          name: 'Daily Barefoot Checklist',
+          exercises: [
+            exObj('h_roll', 'Release', 'Mid-Arch Roll', 1, '60s/foot', 'Gentle Seated', 10, 60, 'Soft middle arch only.', [{ name: 'Thumb Arch Massage', cue: 'No equipment.' }]),
+            exObj('h_shortfoot', 'Arch', 'Short-Foot Arch Domings', 2, '10', '5s Hold', 15, 5, 'Draw big-toe base toward heel without curling toes.', [{ name: 'Towel Scrunches', target: '15', cue: 'Barefoot.' }]),
+            exObj('h_toeyoga', 'Control', 'Toe Yoga', 2, '10', 'Slow Control', 15, null, 'Lift big toe, then switch to 4 little toes.', [{ name: 'Toe Spreads', cue: '3s wide hold.' }]),
+            exObj('h_circles', 'Mobility', 'Slow Ankle Circles', 1, '10/dir', 'Full Range', 10, null, 'Largest pain-free circle possible.', [{ name: 'Ankle Alphabet', cue: 'Trace A–Z.' }])
+          ]
+        }]
+      };
+    }
+
+    function getActiveVariant(ex) {
+      const sel = state.selectedAlt[ex.id] || 'primary';
+      if (sel === 'primary') return { ...ex.primary, variantId: 'primary', isSwapped: false };
+      if (sel === 'custom') {
+        const nm = (state.customAltName[ex.id] || '').trim() || 'Custom Exercise';
+        return { ...ex.primary, name: nm, variantId: 'custom', isSwapped: true };
+      }
+      const found = (ex.alts || []).find(a => a.id === sel);
+      return found ? { ...found, variantId: found.id, isSwapped: true } : { ...ex.primary, variantId: 'primary', isSwapped: false };
+    }
+
+    /* =====================================================================
+       LIVE WORKOUT STOPWATCH (INDEPENDENT PER SECTION)
+       ===================================================================== */
+    let swInterval = null;
+
+    function getStopwatchMs(sec = getSectionState()) {
+      const wt = sec.workoutTimer;
+      if (!wt.isRunning || !wt.startTimestamp) return wt.accumulatedMs || 0;
+      return (wt.accumulatedMs || 0) + (Date.now() - wt.startTimestamp);
+    }
+
+    function fmtClock(ms) {
+      const s = Math.max(0, Math.floor(ms / 1000));
+      const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+      const p = n => String(n).padStart(2, '0');
+      return h > 0 ? `${p(h)}:${p(m)}:${p(r)}` : `${p(m)}:${p(r)}`;
+    }
+
+    function fmtHuman(ms) {
+      const s = Math.max(0, Math.floor(ms / 1000));
+      const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+      if (h > 0) return `${h}h ${m}m`;
+      if (m > 0) return `${m}m ${r}s`;
+      return `${r}s`;
+    }
+
+    function renderStopwatch() {
+      const sec = getSectionState();
+      const wt = sec.workoutTimer;
+      const elapsed = getStopwatchMs(sec);
+      document.getElementById('swClock').textContent = fmtClock(elapsed);
+
+      const startBtn = document.getElementById('swStartBtn');
+      const pauseBtn = document.getElementById('swPauseBtn');
+      const endBtn = document.getElementById('swEndBtn');
+      const pulse = document.getElementById('swPulse');
+      const status = document.getElementById('swStatusText');
+      const manualRow = document.getElementById('manualMinsRow');
+
+      if (wt.isRunning) {
+        startBtn.style.display = 'none';
+        pauseBtn.style.display = 'inline-flex';
+        endBtn.style.display = 'inline-flex';
+        pulse.classList.add('live');
+        status.textContent = 'Workout Live';
+        manualRow.style.display = 'none';
+        startSwTick();
+      } else if (elapsed > 0) {
+        startBtn.style.display = 'inline-flex';
+        startBtn.textContent = '▶ Resume';
+        pauseBtn.style.display = 'none';
+        endBtn.style.display = 'inline-flex';
+        pulse.classList.remove('live');
+        status.textContent = 'Paused';
+        manualRow.style.display = 'none';
+        stopSwTick();
+      } else {
+        startBtn.style.display = 'inline-flex';
+        startBtn.textContent = '▶ Start';
+        pauseBtn.style.display = 'none';
+        endBtn.style.display = 'none';
+        pulse.classList.remove('live');
+        status.textContent = 'Session Timer';
+        manualRow.style.display = 'flex';
+        stopSwTick();
+      }
+    }
+
+    function startOrResumeStopwatch() {
+      unlockAudio();
+      const sec = getSectionState();
+      if (!sec.workoutTimer.isRunning) {
+        sec.workoutTimer.isRunning = true;
+        sec.workoutTimer.startTimestamp = Date.now();
+        saveState();
+        renderStopwatch();
+        showToast('Session timer started');
+      }
+    }
+
+    function pauseStopwatch() {
+      const sec = getSectionState();
+      if (sec.workoutTimer.isRunning) {
+        sec.workoutTimer.accumulatedMs = getStopwatchMs(sec);
+        sec.workoutTimer.isRunning = false;
+        sec.workoutTimer.startTimestamp = null;
+        saveState();
+        renderStopwatch();
+      }
+    }
+
+    function endStopwatch() {
+      const sec = getSectionState();
+      const finalMs = getStopwatchMs(sec);
+      sec.workoutTimer.accumulatedMs = finalMs;
+      sec.workoutTimer.isRunning = false;
+      sec.workoutTimer.startTimestamp = null;
+      saveState();
+      renderStopwatch();
+      showToast(`Stopped at ${fmtHuman(finalMs)} — tap Log Routine below`);
+    }
+
+    function startSwTick() {
+      stopSwTick();
+      swInterval = setInterval(() => {
+        document.getElementById('swClock').textContent = fmtClock(getStopwatchMs());
+      }, 500);
+    }
+
+    function stopSwTick() {
+      if (swInterval) { clearInterval(swInterval); swInterval = null; }
+    }
+
+    /* =====================================================================
+       FLOATING COUNTDOWN PILL (WORK/HOLD vs REST)
+       ===================================================================== */
+    let fpState = { active: false, mode: 'rest', remaining: 0, running: false, label: '', interval: null };
+
+    function launchFloatingTimer(mode, seconds, label) {
+      unlockAudio();
+      if (fpState.interval) clearInterval(fpState.interval);
+      fpState = { active: true, mode, remaining: seconds, running: true, label, interval: null };
+      renderFloatingPill();
+      fpState.interval = setInterval(() => {
+        if (!fpState.running) return;
+        fpState.remaining--;
+        if (fpState.remaining <= 0) {
+          fpState.remaining = 0;
+          fpState.running = false;
+          clearInterval(fpState.interval);
+          playChime(fpState.mode);
+          showToast(fpState.mode === 'rest' ? 'Rest complete — next set!' : `${fpState.label} hold complete!`);
+        }
+        renderFloatingPill();
+      }, 1000);
+    }
+
+    function renderFloatingPill() {
+      const el = document.getElementById('floatingPill');
+      if (!fpState.active) { el.classList.remove('active'); return; }
+      el.classList.add('active');
+      el.classList.toggle('mode-rest', fpState.mode === 'rest');
+      el.classList.toggle('mode-work', fpState.mode === 'work');
+      document.getElementById('fpTag').textContent = fpState.mode === 'rest' ? 'Rest Timer' : 'Hold / Work Timer';
+      document.getElementById('fpDigits').textContent = fmtClock(fpState.remaining * 1000);
+      document.getElementById('fpSub').textContent = fpState.label;
+      document.getElementById('fpPauseBtn').textContent = fpState.running ? 'Pause' : (fpState.remaining === 0 ? 'Done' : 'Resume');
+    }
+
+    function toggleFloatingTimer() {
+      if (fpState.remaining <= 0) { closeFloatingTimer(); return; }
+      fpState.running = !fpState.running;
+      renderFloatingPill();
+    }
+
+    function adjustFloatingTimer(delta) {
+      fpState.remaining = Math.max(0, fpState.remaining + delta);
+      renderFloatingPill();
+    }
+
+    function closeFloatingTimer() {
+      if (fpState.interval) clearInterval(fpState.interval);
+      fpState.active = false;
+      fpState.running = false;
+      renderFloatingPill();
+    }
+
+    /* =====================================================================
+       RENDER TRAIN TAB
+       ===================================================================== */
+    function renderTrainTab() {
+      const secKey = getSectionKey();
+      const sec = getSectionState(secKey);
+      const subs = getSubsForSection(secKey);
+      if (!subs.some(s => s.id === sec.activeSub)) sec.activeSub = subs[0].id;
+
+      // Recovery Body-Part Rail
+      const partRail = document.getElementById('recoveryPartRail');
+      if (state.activeMode === 'recovery') {
+        partRail.style.display = 'flex';
+        partRail.innerHTML = RECOVERY_PARTS.map(pt => `
+          <button class="rail-pill ${state.recoveryPart === pt.id ? 'active' : ''}" onclick="selectRecoveryPart('${pt.id}', false)">
+            ${escapeHtml(pt.name)}
+          </button>
+        `).join('');
+      } else {
+        partRail.style.display = 'none';
+      }
+
+      // Session Sub-Pills
+      const subRail = document.getElementById('sessionSubRail');
+      subRail.innerHTML = subs.map(s => `
+        <button class="rail-pill ${sec.activeSub === s.id ? 'active' : ''}" onclick="selectSub('${s.id}')">
+          ${escapeHtml(s.label)}
+        </button>
+      `).join('');
+
+      const bp = getSessionBlueprint(secKey, sec.activeSub);
+
+      // Guardrail Banner
+      const gWrap = document.getElementById('guardrailContainer');
+      gWrap.innerHTML = bp.guardrail ? `
+        <div class="guardrail-banner">
+          <div class="guardrail-title">🛡️ ${escapeHtml(bp.guardrail.title)}</div>
+          <div>${escapeHtml(bp.guardrail.text)}</div>
+        </div>
+      ` : '';
+
+      // Compute completion
+      let totalSets = 0, doneSets = 0;
+      const exKey = (exId) => `${sec.activeSub}_${exId}`;
+      bp.blocks.forEach(b => b.exercises.forEach(ex => {
+        const k = exKey(ex.id);
+        const v = getActiveVariant(ex);
+        if (!sec.setsDone[k] || sec.setsDone[k].length !== v.sets) sec.setsDone[k] = Array(v.sets).fill(false);
+        if (!sec.repsLogged[k] || sec.repsLogged[k].length !== v.sets) sec.repsLogged[k] = Array(v.sets).fill('');
+        if (!sec.skipped[k]) {
+          totalSets += v.sets;
+          doneSets += sec.setsDone[k].filter(Boolean).length;
+        }
+      }));
+      const pct = totalSets > 0 ? Math.round((doneSets / totalSets) * 100) : 100;
+
+      // Session Blueprint Card
+      const pillarBarHtml = (bp.pillars || []).map(p => `<div class="pillar-seg" style="width:${p.pct}%; background:${p.color};"></div>`).join('');
+      const pillarChipsHtml = (bp.pillars || []).map(p => `<span class="chip chip-tonal"><span style="width:7px;height:7px;border-radius:50%;background:${p.color};"></span>${escapeHtml(p.name)} ${p.pct}%</span>`).join('');
+      const outlineRowsHtml = bp.blocks.map(b => `<div class="outline-row"><span>${escapeHtml(b.name)}</span><span class="num">${b.exercises.length} drills</span></div>`).join('');
+
+      document.getElementById('blueprintCard').innerHTML = `
+        <div class="card-row">
+          <div>
+            <span class="chip chip-accent" style="margin-bottom:8px;">${escapeHtml(bp.stageBadge)}</span>
+            <h2 class="h-title">${escapeHtml(bp.title)}</h2>
+          </div>
+          <span class="chip chip-tonal num">${escapeHtml(bp.duration)}</span>
+        </div>
+        <div class="pillar-bar">${pillarBarHtml}</div>
+        <div class="pillar-chips">${pillarChipsHtml}</div>
+        <p class="blueprint-obj">${escapeHtml(bp.objective)}</p>
+        <div class="card-row">
+          <button class="outline-toggle" onclick="toggleOutlineDrawer()">View Session Outline ▾</button>
+          <span class="num" style="font-size:12.5px; font-weight:800; color:var(--accent);">${pct}% Complete</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" style="width:${pct}%;"></div></div>
+        <div id="outlineDrawer" class="outline-drawer">${outlineRowsHtml}</div>
+      `;
+
+      // Render Exercise Cards
+      const listArea = document.getElementById('exerciseListArea');
+      listArea.innerHTML = '';
+
+      bp.blocks.forEach(block => {
+        const lbl = document.createElement('div');
+        lbl.className = 'section-label';
+        lbl.textContent = block.name;
+        listArea.appendChild(lbl);
+
+        block.exercises.forEach(ex => {
+          const k = exKey(ex.id);
+          const v = getActiveVariant(ex);
+          const isSkipped = !!sec.skipped[k];
+          const doneArr = sec.setsDone[k];
+          const repsArr = sec.repsLogged[k];
+          const allDone = !isSkipped && doneArr.every(Boolean);
+
+          const card = document.createElement('div');
+          card.className = `ex-card ${allDone ? 'all-done' : ''} ${isSkipped ? 'skipped' : ''}`;
+
+          let altHtml = `
+            <button class="alt-item ${v.variantId === 'primary' ? 'selected' : ''}" onclick="selectAlt('${ex.id}','primary')">
+              <span style="font-weight:700; font-size:13px;">★ Primary: ${escapeHtml(ex.primary.name)}</span>
+              <span style="font-size:11.5px; color:var(--text-sub);">${ex.primary.sets} × ${escapeHtml(ex.primary.target)} • ${escapeHtml(ex.primary.tempo)}</span>
+            </button>
+          `;
+          (ex.alts || []).forEach(a => {
+            altHtml += `
+              <button class="alt-item ${v.variantId === a.id ? 'selected' : ''}" onclick="selectAlt('${ex.id}','${a.id}')">
+                <span style="font-weight:700; font-size:13px;">${escapeHtml(a.name)}</span>
+                <span style="font-size:11.5px; color:var(--text-sub);">${a.sets} × ${escapeHtml(a.target)} • ${escapeHtml(a.tempo)}</span>
+              </button>
+            `;
+          });
+          altHtml += `
+            <div style="display:flex; gap:6px; margin-top:8px;">
+              <input id="custAlt_${ex.id}" class="note-inp" style="background:var(--surface-1);" type="text" placeholder="Custom exercise name..." value="${escapeHtml(state.customAltName[ex.id] || '')}" />
+              <button class="btn btn-accent btn-xs" onclick="applyCustomAlt('${ex.id}')">Use</button>
+            </div>
+          `;
+
+          let setsHtml = '';
+          for (let i = 0; i < v.sets; i++) {
+            const isD = doneArr[i];
+            setsHtml += `
+              <div class="set-box ${isD ? 'done' : ''}">
+                <button class="set-circle ${isD ? 'done' : ''}" onclick="toggleSet('${k}',${i},'${escapeJs(v.target)}')">${isD ? '✓' : 'S' + (i + 1)}</button>
+                <input class="rep-inp num" type="text" inputmode="decimal" placeholder="${escapeHtml(v.target)}" value="${escapeHtml(repsArr[i] || '')}" onchange="updateRep('${k}',${i},this.value)" />
+              </div>
+            `;
+          }
+
+          const isCardioEx = isCardioExercise(ex, v);
+          const met = (sec.metrics && sec.metrics[k]) ? sec.metrics[k] : {};
+          const cardioMetricsHtml = isCardioEx ? `
+            <div class="cardio-metrics-grid">
+              <div class="cm-field">
+                <label class="cm-lbl">Warm-up (m)</label>
+                <input class="cm-inp num" type="number" inputmode="decimal" min="0" step="0.5" placeholder="e.g. 3" value="${escapeHtml(met.warmupMins ?? '')}" onchange="updateMetric('${k}','warmupMins',this.value)" />
+              </div>
+              <div class="cm-field">
+                <label class="cm-lbl">Work (m)</label>
+                <input class="cm-inp num" type="number" inputmode="decimal" min="0" step="0.5" placeholder="${v.workSec ? Math.round(v.workSec/60) : '15'}" value="${escapeHtml(met.workMins ?? '')}" onchange="updateMetric('${k}','workMins',this.value)" />
+              </div>
+              <div class="cm-field">
+                <label class="cm-lbl">Cool-dn (m)</label>
+                <input class="cm-inp num" type="number" inputmode="decimal" min="0" step="0.5" placeholder="e.g. 3" value="${escapeHtml(met.cooldownMins ?? '')}" onchange="updateMetric('${k}','cooldownMins',this.value)" />
+              </div>
+              <div class="cm-field">
+                <label class="cm-lbl" style="color:var(--rose);">Avg HR (bpm)</label>
+                <input class="cm-inp hr-inp num" type="number" inputmode="numeric" min="40" max="220" placeholder="e.g. 145" value="${escapeHtml(met.avgHr ?? '')}" onchange="updateMetric('${k}','avgHr',this.value)" />
+              </div>
+            </div>
+          ` : '';
+
+          const workBtn = v.workSec ? `
+            <button class="btn-work" onclick="launchFloatingTimer('work',${v.workSec},'${escapeJs(v.name)}')">
+              ⏱ Hold / Work (${v.workSec >= 60 ? Math.round(v.workSec / 60) + 'm' : v.workSec + 's'})
+            </button>` : '';
+
+          card.innerHTML = `
+            <div class="ex-top">
+              <span class="chip chip-accent">${escapeHtml(ex.pillar)}</span>
+              <div style="display:flex; gap:6px;">
+                ${!isSkipped ? `<button class="btn btn-tonal btn-xs" onclick="toggleAltDrawer('alt_${ex.id}')">⇄ Swap</button>` : ''}
+                <button class="btn ${isSkipped ? 'btn-accent' : 'btn-tonal'} btn-xs" onclick="toggleSkip('${k}')">${isSkipped ? '↩ Undo' : 'Skip'}</button>
+              </div>
+            </div>
+            <div class="ex-title">
+              <span>${escapeHtml(v.name)}</span>
+              ${v.isSwapped ? `<span class="chip chip-sky">Alt</span>` : ''}
+              ${isSkipped ? `<span class="chip chip-rose">Skipped</span>` : ''}
+            </div>
+            ${!isSkipped ? `
+              <div class="ex-target-line num">${v.sets} × ${escapeHtml(v.target)} • ${escapeHtml(v.tempo)} • Rest ${v.restSec || 45}s</div>
+              <div id="alt_${ex.id}" class="alt-drawer">${altHtml}</div>
+              <div class="ex-cue">${escapeHtml(v.cue)}</div>
+              <div class="sets-row">${setsHtml}</div>
+              ${cardioMetricsHtml}
+              <div class="timers-row">
+                ${workBtn}
+                <button class="btn-rest" onclick="launchFloatingTimer('rest',${v.restSec || 45},'${escapeJs(v.name)}')">⏳ Rest (${v.restSec || 45}s)</button>
+              </div>
+              <input class="note-inp" type="text" placeholder="Weight / Pain 0–10 / Note..." value="${escapeHtml(sec.notes[k] || '')}" onchange="updateNote('${k}',this.value)" />
+            ` : `<div style="font-size:12.5px; color:var(--text-muted);">Skipped for this session — will be noted in History.</div>`}
+          `;
+          listArea.appendChild(card);
+        });
+      });
+
+      renderStopwatch();
+    }
+
+    function toggleOutlineDrawer() {
+      const el = document.getElementById('outlineDrawer');
+      if (el) el.classList.toggle('open');
+    }
+    function toggleAltDrawer(id) {
+      const el = document.getElementById(id);
+      if (el) el.classList.toggle('open');
+    }
+    function selectSub(subId) {
+      const sec = getSectionState();
+      sec.activeSub = subId;
+      saveState();
+      renderTrainTab();
+    }
+    function selectAlt(exId, vid) {
+      state.selectedAlt[exId] = vid;
+      saveState();
+      renderTrainTab();
+      showToast('Exercise swapped');
+    }
+    function applyCustomAlt(exId) {
+      const val = (document.getElementById(`custAlt_${exId}`)?.value || '').trim();
+      if (!val) { showToast('Enter a custom exercise name'); return; }
+      state.customAltName[exId] = val;
+      state.selectedAlt[exId] = 'custom';
+      saveState();
+      renderTrainTab();
+      showToast(`Swapped to ${val}`);
+    }
+    function toggleSkip(k) {
+      const sec = getSectionState();
+      sec.skipped[k] = !sec.skipped[k];
+      saveState();
+      renderTrainTab();
+    }
+    function toggleSet(k, i, target) {
+      unlockAudio();
+      const sec = getSectionState();
+      sec.setsDone[k][i] = !sec.setsDone[k][i];
+      if (sec.setsDone[k][i] && !(sec.repsLogged[k][i] || '').trim()) {
+        sec.repsLogged[k][i] = target;
+      }
+      saveState();
+      renderTrainTab();
+    }
+    function updateRep(k, i, val) {
+      const sec = getSectionState();
+      sec.repsLogged[k][i] = val.trim();
+      saveState();
+    }
+    function updateNote(k, val) {
+      const sec = getSectionState();
+      sec.notes[k] = val;
+      saveState();
+    }
+    function isCardioExercise(ex, v) {
+      if (state.activeMode === 'cardio') return true;
+      const pil = (ex.pillar || '').toLowerCase();
+      if (['endurance', 'vo2max', 'rsa', 'aerobic flush', 'flush', 'blood flow', 'warm-up'].includes(pil)) return true;
+      if (v && v.workSec && v.workSec >= 120) return true;
+      return false;
+    }
+    function updateMetric(k, field, val) {
+      const sec = getSectionState();
+      if (!sec.metrics) sec.metrics = {};
+      if (!sec.metrics[k]) sec.metrics[k] = {};
+      const num = parseFloat(val);
+      sec.metrics[k][field] = isNaN(num) ? null : num;
+      saveState();
+    }
+
+    /* =====================================================================
+       COMPLETE & LOG ROUTINE RECEIPT TO HISTORY
+       ===================================================================== */
+    function completeAndLogSession() {
+      const secKey = getSectionKey();
+      const sec = getSectionState(secKey);
+      const bp = getSessionBlueprint(secKey, sec.activeSub);
+      const modeMeta = FOCUS_MODES.find(m => m.id === state.activeMode);
+      const partMeta = state.activeMode === 'recovery' ? RECOVERY_PARTS.find(p => p.id === state.recoveryPart) : null;
+
+      let durationMs = getStopwatchMs(sec);
+      if (durationMs === 0) {
+        const man = parseFloat(document.getElementById('manualMinsInput').value);
+        if (!isNaN(man) && man > 0) durationMs = Math.round(man * 60000);
+      }
+
+      const exKey = (exId) => `${sec.activeSub}_${exId}`;
+      const exercisesLog = [];
+      let completedCount = 0, skippedCount = 0, totalSetsDone = 0;
+
+      bp.blocks.forEach(b => b.exercises.forEach(ex => {
+        const k = exKey(ex.id);
+        const v = getActiveVariant(ex);
+        const isSkipped = !!sec.skipped[k];
+        const doneArr = sec.setsDone[k] || [];
+        const repsArr = sec.repsLogged[k] || [];
+        const setsDoneCount = doneArr.filter(Boolean).length;
+        if (isSkipped) skippedCount++;
+        else if (setsDoneCount > 0) { completedCount++; totalSetsDone += setsDoneCount; }
+
+        const met = (sec.metrics && sec.metrics[k]) ? sec.metrics[k] : {};
+        exercisesLog.push({
+          name: v.name, isSwapped: v.isSwapped, skipped: isSkipped,
+          isCardio: isCardioExercise(ex, v),
+          setsDone: setsDoneCount, totalSets: v.sets,
+          repsPerSet: repsArr.map((r, i) => `S${i + 1}: ${r || (doneArr[i] ? v.target : '-')}`),
+          warmupMins: met.warmupMins ?? null,
+          workMins: met.workMins ?? null,
+          cooldownMins: met.cooldownMins ?? null,
+          avgHr: met.avgHr ?? null,
+          note: sec.notes[k] || ''
+        });
+      }));
+
+      const entry = {
+        id: 'log_' + Date.now(),
+        date: new Date().toISOString(),
+        mode: state.activeMode,
+        modeLabel: partMeta ? `Recovery • ${partMeta.name}` : modeMeta.short,
+        stageBadge: bp.stageBadge,
+        sessionTitle: bp.title,
+        pillars: bp.pillars || [],
+        durationMs,
+        durationLabel: durationMs > 0 ? fmtHuman(durationMs) : 'Not timed',
+        totalSetsDone,
+        completedCount,
+        skippedCount,
+        exercises: exercisesLog
+      };
+
+      state.history.unshift(entry);
+
+      // Reset checkboxes & timer for this session only
+      bp.blocks.forEach(b => b.exercises.forEach(ex => {
+        const k = exKey(ex.id);
+        delete sec.setsDone[k];
+        delete sec.repsLogged[k];
+        delete sec.skipped[k];
+        if (sec.metrics) delete sec.metrics[k];
+      }));
+      sec.workoutTimer = { isRunning: false, startTimestamp: null, accumulatedMs: 0 };
+      document.getElementById('manualMinsInput').value = '';
+      saveState();
+      renderTrainTab();
+      renderFocusTab();
+      renderHistoryTab();
+      showToast(`Logged ${bp.title} (${entry.durationLabel})`);
+    }
+
+    /* =====================================================================
+       TAB 2: FOCUS HUB + ADAPTIVE WEEKLY PLAN
+       ===================================================================== */
+    function setFocusSubView(v) {
+      focusSubView = v;
+      document.getElementById('focusSegModes').classList.toggle('active', v === 'modes');
+      document.getElementById('focusSegPlan').classList.toggle('active', v === 'plan');
+      document.getElementById('focusModesView').style.display = v === 'modes' ? 'block' : 'none';
+      document.getElementById('focusPlanView').style.display = v === 'plan' ? 'block' : 'none';
+      if (v === 'plan') renderWeeklyPlan();
+    }
+
+    function renderFocusTab() {
+      const container = document.getElementById('focusModeCards');
+      container.innerHTML = FOCUS_MODES.map(m => {
+        const isActive = state.activeMode === m.id;
+        const count = state.history.filter(h => h.mode === m.id).length;
+        return `
+          <button class="mode-card ${isActive ? 'active-mode' : ''}" onclick="selectFocusMode('${m.id}')">
+            <div class="card-row">
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="width:12px; height:12px; border-radius:50%; background:${m.color};"></span>
+                <span style="font-size:16px; font-weight:800;">${escapeHtml(m.name)}</span>
+              </div>
+              <span class="chip ${isActive ? 'chip-accent' : 'chip-tonal'} num">${isActive ? 'Active' : count + ' logged'}</span>
+            </div>
+            <div style="font-size:13px; color:var(--text-sub);">${escapeHtml(m.desc)}</div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:2px;">
+              ${m.pillars.map(p => `<span class="chip chip-tonal" style="font-size:11px; padding:4px 9px;">${escapeHtml(p)}</span>`).join('')}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      const bGrid = document.getElementById('focusBodyGrid');
+      bGrid.innerHTML = RECOVERY_PARTS.map(pt => {
+        const isAct = state.activeMode === 'recovery' && state.recoveryPart === pt.id;
+        return `
+          <button class="body-card ${isAct ? 'active-part' : ''}" onclick="selectRecoveryPart('${pt.id}', true)">
+            <div class="card-row">
+              <span style="font-weight:800; font-size:14px;">${escapeHtml(pt.name)}</span>
+              ${pt.tag ? `<span class="chip chip-teal" style="font-size:10px; padding:2px 7px;">${escapeHtml(pt.tag)}</span>` : ''}
+            </div>
+            <span style="font-size:11.5px; color:var(--text-sub);">${escapeHtml(pt.sub)}</span>
+          </button>
+        `;
+      }).join('');
+
+      renderWeeklyPlan();
+    }
+
+    function selectFocusMode(modeId) {
+      state.activeMode = modeId;
+      saveState();
+      applyThemeAndHeader();
+      renderTrainTab();
+      renderFocusTab();
+      renderTimerPresets();
+      switchTab('train');
+      const m = FOCUS_MODES.find(x => x.id === modeId);
+      showToast(`Switched to ${m.name}`);
+    }
+
+    function selectRecoveryPart(partId, jumpToTrain) {
+      state.activeMode = 'recovery';
+      state.recoveryPart = partId;
+      saveState();
+      applyThemeAndHeader();
+      renderTrainTab();
+      renderFocusTab();
+      renderTimerPresets();
+      if (jumpToTrain) switchTab('train');
+      const pt = RECOVERY_PARTS.find(x => x.id === partId);
+      showToast(`Recovery focus: ${pt.name}`);
+    }
+
+    function renderWeeklyPlan() {
+      const plans = {
+        full: {
+          title: '12-Week Athletic Split', sub: '48h recovery between lower-limb armor sessions',
+          days: [
+            ['MON', 'Push (Gym) + Daily 5-Min Habits', 'Upper push; legs stay fresh for Tuesday power.'],
+            ['TUE', 'Session A: Power & Armor + Pull', 'Fresh CNS power first, then Pull hypertrophy.'],
+            ['WED', 'Rest / Active Walk + Daily Habits', '48h tendon recovery window.'],
+            ['THU', 'Controlled Legs + Session B: Engine', 'Zero-impact bike/rower intervals + core.'],
+            ['FRI', 'Upper / Sharms + Daily Habits', 'Keep legs fresh ahead of Saturday base.'],
+            ['SAT', 'Session C: Zone 2 Base & Flush', 'Capillary stamina + ankle/hip decompression.'],
+            ['SUN', 'Full Rest + Daily Habits', 'Complete CNS & joint recovery.']
+          ]
+        },
+        recovery: {
+          title: 'Athlete Rehab & Recovery Split', sub: 'High-frequency low-irritability loading (0–3/10 pain rule)',
+          days: [
+            ['MON', 'Target Rehab Stage 1 / Isometric', 'Analgesia + VMO / tendon activation.'],
+            ['TUE', 'Upper Body Gym + Easy Bike Flush', 'Zero knee compression; keep blood flowing.'],
+            ['WED', 'Target Rehab Stage 1 or 2', 'Controlled alignment & hip stability.'],
+            ['THU', 'Rest / Gentle Mobility & Breathwork', '24h tissue response check.'],
+            ['FRI', 'Target Rehab Stage 2 / Strength', 'Eccentric control & posterior chain.'],
+            ['SAT', 'High-Cadence Bike / Zone 1 Flush', 'Synovial fluid nourishment & endurance.'],
+            ['SUN', 'Full Rest + Barefoot Reset', 'Reset for next week’s progression.']
+          ]
+        },
+        cardio: {
+          title: 'Cardio & Endurance Engine Split', sub: '80% Zone 2 aerobic base / 20% high-output intervals',
+          days: [
+            ['MON', 'Zone 2 Aerobic Base (30–40m)', 'Conversational nasal pace on bike/incline.'],
+            ['TUE', 'Upper Strength + 10m Easy Flush', 'Keep legs fresh for Wednesday VO2max.'],
+            ['WED', 'VO2max 3m / 2m Intervals', 'Raise oxygen ceiling with zero joint impact.'],
+            ['THU', 'Active Flush & Nasal Breathing', 'Zone 1 blood flow + CO2 tolerance.'],
+            ['FRI', '5-a-Side Repeated Sprint Ability', '15s/30s burst repeatability.'],
+            ['SAT', 'Long Zone 2 Base (40–45m)', 'Deep capillary & stamina builder.'],
+            ['SUN', 'Full Rest', 'Supercompensation & recovery.']
+          ]
+        },
+        power: {
+          title: 'Power & Tendon Force Split', sub: 'Max intent with full CNS rest between sets',
+          days: [
+            ['MON', 'Ballistic & Rotational Power', 'Fresh CNS slams & explosive presses.'],
+            ['TUE', 'Anti-Rotation Core & Mobility', 'Trunk stiffness & hip alignment.'],
+            ['WED', 'Lower-Limb Force & Armor', 'Wall sits, tibialis & calf tendon load.'],
+            ['THU', 'Rest / Zone 1 Walk', 'CNS recovery.'],
+            ['FRI', 'Ballistic Power + Upper Gym', 'Crisp speed, 2–3 reps in reserve.'],
+            ['SAT', 'Lower-Limb Force & Core', 'Reinforce deceleration armor.'],
+            ['SUN', 'Full Rest', 'Complete recovery.']
+          ]
+        },
+        mobility: {
+          title: 'Mobility & Joint Health Split', sub: 'Daily 10–18 min movement quality',
+          days: [
+            ['MON', 'Lower-Body Athletic Flow', 'Ankles, 90/90 hips & plantar release.'],
+            ['TUE', 'Hip & Thoracic Unlock', 'Open upper back & release neck tension.'],
+            ['WED', 'Daily 5-Min Barefoot Armor', 'Arch domings & toe yoga.'],
+            ['THU', 'Lower-Body Athletic Flow', 'Reinforce dorsiflexion & hip rotation.'],
+            ['FRI', 'Hip & Thoracic Unlock', 'Decompress spine before weekend.'],
+            ['SAT', 'Full Body Flow + Easy Walk', 'Active blood flow.'],
+            ['SUN', 'Daily 5-Min Barefoot + Breathing', 'Calm CNS reset.']
+          ]
+        }
+      };
+      const pl = plans[state.activeMode] || plans.full;
+      document.getElementById('weeklyPlanTitle').textContent = pl.title;
+      document.getElementById('weeklyPlanSub').textContent = pl.sub;
+      document.getElementById('weeklyPlanList').innerHTML = pl.days.map(d => `
+        <div class="sched-row">
+          <div class="sched-day">${d[0]}</div>
+          <div>
+            <div style="font-weight:700; font-size:13.5px;">${escapeHtml(d[1])}</div>
+            <div style="font-size:12px; color:var(--text-sub); margin-top:2px;">${escapeHtml(d[2])}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* =====================================================================
+       TAB 3: PIXEL CLOCK STANDALONE TIMER
+       ===================================================================== */
+    let tabTimer = { work: 35, rest: 60, rounds: 3, phase: 'ready', round: 1, remaining: 35, running: false, interval: null };
+
+    function renderTimerPresets() {
+      const presets = [
+        { w: 35, r: 60, n: 3, t: 'Knee Wall Sit', s: '35s Hold / 60s Rest × 3' },
+        { w: 45, r: 60, n: 3, t: 'Achilles Iso Hold', s: '45s Hold / 60s Rest × 3' },
+        { w: 15, r: 30, n: 10, t: '5-a-Side RSA', s: '15s Hard / 30s Easy × 10' },
+        { w: 180, r: 120, n: 4, t: 'VO2max Engine', s: '3m Hard / 2m Easy × 4' },
+        { w: 4, r: 4, n: 12, t: 'Box Breathing', s: '4s / 4s Rhythm × 12' },
+        { w: 60, r: 10, n: 2, t: 'Mid-Arch Roll', s: '60s / Foot • 10s Switch' }
+      ];
+      document.getElementById('timerPresetsGrid').innerHTML = presets.map(p => `
+        <button class="preset-tile" onclick="applyTabPreset(${p.w},${p.r},${p.n},'${escapeJs(p.t)}')">
+          <div style="font-weight:700; font-size:13px;">${escapeHtml(p.t)}</div>
+          <div style="font-size:11.5px; color:var(--text-sub); margin-top:2px;">${escapeHtml(p.s)}</div>
+        </button>
+      `).join('');
+    }
+
+    function applyTabPreset(w, r, n, lbl) {
+      document.getElementById('custWork').value = w;
+      document.getElementById('custRest').value = r;
+      document.getElementById('custRounds').value = n;
+      tabTimer = { work: w, rest: r, rounds: n, phase: 'ready', round: 1, remaining: w, running: false, interval: tabTimer.interval };
+      resetTabTimer();
+      showToast(`Loaded: ${lbl}`);
+    }
+
+    function applyCustomTabTimer() {
+      tabTimer.work = Math.max(3, parseInt(document.getElementById('custWork').value, 10) || 35);
+      tabTimer.rest = Math.max(0, parseInt(document.getElementById('custRest').value, 10) || 0);
+      tabTimer.rounds = Math.max(1, parseInt(document.getElementById('custRounds').value, 10) || 1);
+      resetTabTimer();
+    }
+
+    function toggleTabTimer() {
+      unlockAudio();
+      if (tabTimer.running) {
+        tabTimer.running = false;
+        clearInterval(tabTimer.interval);
+      } else {
+        if (tabTimer.phase === 'ready' || tabTimer.phase === 'done') {
+          tabTimer.phase = 'work'; tabTimer.round = 1; tabTimer.remaining = tabTimer.work;
+        }
+        tabTimer.running = true;
+        tabTimer.interval = setInterval(tickTabTimer, 1000);
+      }
+      renderTabTimer();
+    }
+
+    function tickTabTimer() {
+      tabTimer.remaining--;
+      if (tabTimer.remaining <= 0) {
+        if (tabTimer.phase === 'work') {
+          if (tabTimer.round >= tabTimer.rounds) {
+            tabTimer.phase = 'done'; tabTimer.running = false; clearInterval(tabTimer.interval); playChime('work');
+          } else if (tabTimer.rest > 0) {
+            tabTimer.phase = 'rest'; tabTimer.remaining = tabTimer.rest; playChime('rest');
+          } else {
+            tabTimer.round++; tabTimer.remaining = tabTimer.work; playChime('work');
+          }
+        } else if (tabTimer.phase === 'rest') {
+          tabTimer.round++; tabTimer.phase = 'work'; tabTimer.remaining = tabTimer.work; playChime('work');
+        }
+      }
+      renderTabTimer();
+    }
+
+    function resetTabTimer() {
+      if (tabTimer.interval) clearInterval(tabTimer.interval);
+      tabTimer.running = false; tabTimer.phase = 'ready'; tabTimer.round = 1; tabTimer.remaining = tabTimer.work;
+      renderTabTimer();
+    }
+
+    function renderTabTimer() {
+      document.getElementById('tabTimerDigits').textContent = fmtClock(Math.max(0, tabTimer.remaining) * 1000);
+      document.getElementById('tabTimerPhase').textContent = tabTimer.phase.toUpperCase();
+      document.getElementById('tabTimerRound').textContent = `Round ${tabTimer.round} / ${tabTimer.rounds}`;
+      document.getElementById('tabTimerStartBtn').textContent = tabTimer.running ? 'Pause Clock' : (tabTimer.phase === 'done' ? 'Restart' : 'Start Clock');
+      const total = tabTimer.phase === 'rest' ? Math.max(1, tabTimer.rest) : Math.max(1, tabTimer.work);
+      const frac = tabTimer.phase === 'done' ? 0 : (tabTimer.remaining / total);
+      const ring = document.getElementById('tabRingFg');
+      ring.style.strokeDashoffset = (615.75 * (1 - frac)).toFixed(2);
+      ring.style.stroke = tabTimer.phase === 'rest' ? 'var(--amber)' : 'var(--accent)';
+    }
+
+    /* =====================================================================
+       TAB 4: READINESS CHECK-IN
+       ===================================================================== */
+    const curReadiness = { knee: 0, shin: 0, head: 0 };
+
+    function updateReadinessUI(field, val) {
+      const n = parseInt(val, 10);
+      curReadiness[field] = n;
+      const chip = document.getElementById(`rVal-${field}`);
+      chip.textContent = `${n} / 10`;
+      chip.className = `chip num ${n <= 2 ? 'chip-mint' : n <= 5 ? 'chip-amber' : 'chip-rose'}`;
+
+      const mx = Math.max(curReadiness.knee, curReadiness.shin, curReadiness.head);
+      const ban = document.getElementById('readinessBanner');
+      const t = document.getElementById('readinessTitle');
+      const d = document.getElementById('readinessDesc');
+      if (mx <= 2) {
+        ban.style.background = 'var(--mint-bg)'; ban.style.color = 'var(--mint)';
+        t.textContent = 'GREEN — Cleared to Train';
+        d.textContent = 'All markers are in the safe 0–2/10 zone. Keep breathing smooth and form crisp.';
+      } else if (mx <= 5) {
+        ban.style.background = 'var(--amber-bg)'; ban.style.color = 'var(--amber)';
+        t.textContent = 'AMBER — Keep Impact OFF / Recovery Focus';
+        d.textContent = 'Moderate soreness detected. Switch to Recovery Mode or trim volume 20%.';
+      } else {
+        ban.style.background = 'var(--rose-bg)'; ban.style.color = 'var(--rose)';
+        t.textContent = 'RED — Mobility & Gentle Flush Only';
+        d.textContent = 'High symptom score. Skip heavy loading and stick to Stage 1 isometrics, breathwork, or rest.';
+      }
+    }
+
+    function saveReadinessLog() {
+      const mx = Math.max(curReadiness.knee, curReadiness.shin, curReadiness.head);
+      const status = mx <= 2 ? 'GREEN' : mx <= 5 ? 'AMBER' : 'RED';
+      state.readinessLogs.unshift({ id: 'rd_' + Date.now(), date: new Date().toISOString(), ...curReadiness, status });
+      saveState();
+      renderReadinessHistory();
+      showToast(`Check-In saved (${status})`);
+    }
+
+    function renderReadinessHistory() {
+      const el = document.getElementById('readinessHistoryList');
+      if (!state.readinessLogs.length) {
+        el.innerHTML = `<div style="font-size:13px; color:var(--text-muted);">No check-ins logged yet.</div>`;
+        return;
+      }
+      el.innerHTML = state.readinessLogs.slice(0, 8).map(r => {
+        const cls = r.status === 'GREEN' ? 'chip-mint' : r.status === 'AMBER' ? 'chip-amber' : 'chip-rose';
+        const dt = new Date(r.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        return `
+          <div class="m3-subcard card-row" style="margin-bottom:8px;">
+            <div>
+              <div style="font-weight:700; font-size:13px;">${dt}</div>
+              <div style="font-size:12px; color:var(--text-sub);">Knee ${r.knee} • Shin/Foot ${r.shin} • Head ${r.head}</div>
+            </div>
+            <span class="chip ${cls}">${r.status}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* =====================================================================
+       TAB 5: HISTORY & ACTIVITY RECEIPTS
+       ===================================================================== */
+    function setHistoryFilter(f) {
+      historyFilter = f;
+      document.querySelectorAll('#historyFilterRail .rail-pill').forEach(b => b.classList.toggle('active', b.dataset.hf === f));
+      renderHistoryTab();
+    }
+
+    function renderHistoryTab() {
+      const hist = state.history;
+      const totalMs = hist.reduce((a, h) => a + (h.durationMs || 0), 0);
+      const uniqueDays = [...new Set(hist.map(h => (h.date || '').slice(0, 10)).filter(Boolean))].sort().reverse();
+
+      // Streak calculation
+      let streak = 0;
+      if (uniqueDays.length) {
+        const today = new Date().toISOString().slice(0, 10);
+        const yest = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+        if (uniqueDays[0] === today || uniqueDays[0] === yest) {
+          streak = 1;
+          for (let i = 1; i < uniqueDays.length; i++) {
+            const diff = (new Date(uniqueDays[i - 1]) - new Date(uniqueDays[i])) / 86400000;
+            if (Math.round(diff) === 1) streak++;
+            else break;
+          }
+        }
+      }
+
+      document.getElementById('statSessions').textContent = hist.length;
+      document.getElementById('statTotalTime').textContent = totalMs > 0 ? fmtHuman(totalMs) : '0m';
+      document.getElementById('statActiveDays').textContent = uniqueDays.length;
+      document.getElementById('statStreak').textContent = `${streak}d`;
+
+      // Focus Distribution
+      const distBar = document.getElementById('focusDistBar');
+      const distLeg = document.getElementById('focusDistLegend');
+      if (!hist.length) {
+        distBar.innerHTML = '';
+        distLeg.innerHTML = `<span style="font-size:12.5px; color:var(--text-muted);">Log your first routine to see your focus breakdown.</span>`;
+      } else {
+        const counts = FOCUS_MODES.map(m => {
+          const items = hist.filter(h => (h.mode || 'full') === m.id);
+          const mins = Math.round(items.reduce((a, x) => a + (x.durationMs || 0), 0) / 60000);
+          return { ...m, count: items.length, mins, pct: Math.round((items.length / hist.length) * 100) };
+        }).filter(x => x.count > 0);
+        distBar.innerHTML = counts.map(c => `<div class="pillar-seg" style="width:${c.pct}%; background:${c.color};"></div>`).join('');
+        distLeg.innerHTML = counts.map(c => `
+          <span class="chip chip-tonal num"><span style="width:7px;height:7px;border-radius:50%;background:${c.color};"></span>${escapeHtml(c.short)}: ${c.count} (${c.mins}m)</span>
+        `).join('');
+      }
+
+      renderCardioProgression();
+
+      // Filter Receipts
+      const filtered = historyFilter === 'all' ? hist : hist.filter(h => (h.mode || 'full') === historyFilter);
+      const list = document.getElementById('historyReceiptsList');
+      if (!filtered.length) {
+        list.innerHTML = `<div class="m3-card" style="text-align:center; color:var(--text-muted);">No routines logged in this category yet.</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(item => {
+        const dt = new Date(item.date).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const pillarsHtml = (item.pillars || []).map(p => `<span class="chip chip-tonal" style="font-size:10.5px; padding:3px 8px;">${escapeHtml(p.name)}</span>`).join('');
+        const exRows = (item.exercises || []).map(ex => {
+          if (ex.skipped) {
+            return `<div class="receipt-ex" style="opacity:0.6;"><div class="card-row"><strong>${escapeHtml(ex.name)}</strong><span class="chip chip-rose" style="font-size:10px; padding:2px 7px;">Skipped</span></div></div>`;
+          }
+          return `
+            <div class="receipt-ex">
+              <div class="card-row" style="margin-bottom:3px;">
+                <strong>${escapeHtml(ex.name)} ${ex.isSwapped ? '<span style="color:var(--sky); font-size:11px;">(Alt)</span>' : ''}</strong>
+                <span class="num" style="color:var(--accent); font-weight:700;">${ex.setsDone}/${ex.totalSets} sets</span>
+              </div>
+              <div class="num" style="font-size:11.5px; color:var(--text-sub);">${escapeHtml((ex.repsPerSet || []).join(' · '))}</div>
+              ${(ex.warmupMins != null || ex.workMins != null || ex.cooldownMins != null || ex.avgHr != null) ? `
+                <div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:5px;">
+                  ${ex.warmupMins != null ? `<span class="chip chip-tonal num" style="font-size:10.5px; padding:2px 8px;">Warm-up ${ex.warmupMins}m</span>` : ''}
+                  ${ex.workMins != null ? `<span class="chip chip-sky num" style="font-size:10.5px; padding:2px 8px;">Work ${ex.workMins}m</span>` : ''}
+                  ${ex.cooldownMins != null ? `<span class="chip chip-teal num" style="font-size:10.5px; padding:2px 8px;">Cool-dn ${ex.cooldownMins}m</span>` : ''}
+                  ${ex.avgHr != null ? `<span class="chip chip-rose num" style="font-size:10.5px; padding:2px 8px;">♥ ${ex.avgHr} bpm</span>` : ''}
+                </div>
+              ` : ''}
+              ${ex.note ? `<div style="font-size:11.5px; color:var(--sky); margin-top:4px;">Note: ${escapeHtml(ex.note)}</div>` : ''}
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="receipt-card">
+            <div style="cursor:pointer;" onclick="toggleReceipt('${item.id}')">
+              <div class="card-row" style="margin-bottom:6px;">
+                <span class="chip chip-accent" style="font-size:11px;">${escapeHtml(item.modeLabel || 'Full Program')}</span>
+                <span style="font-size:11.5px; color:var(--text-muted);">${dt}</span>
+              </div>
+              <div style="font-size:15.5px; font-weight:800; margin-bottom:8px;">${escapeHtml(item.sessionTitle || 'Routine')}</div>
+              <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                <span class="chip chip-sky num">⏱ ${escapeHtml(item.durationLabel || 'Logged')}</span>
+                <span class="chip chip-mint num">✓ ${item.completedCount ?? 0} Done</span>
+                ${item.skippedCount > 0 ? `<span class="chip chip-rose num">${item.skippedCount} Skipped</span>` : ''}
+              </div>
+              <div class="card-row">
+                <div style="display:flex; gap:5px; flex-wrap:wrap;">${pillarsHtml}</div>
+                <span style="font-size:12px; color:var(--text-sub); font-weight:700;">Receipt ▾</span>
+              </div>
+            </div>
+            <div id="rc_${item.id}" class="receipt-drawer">
+              ${exRows || '<div style="font-size:12px; color:var(--text-muted);">Summary entry.</div>'}
+              <div style="text-align:right; margin-top:8px;">
+                <button class="btn btn-danger btn-xs" onclick="deleteHistoryItem('${item.id}')">Delete Receipt</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+
+    function renderCardioProgression() {
+      const entries = [];
+      state.history.forEach(sess => {
+        (sess.exercises || []).forEach(ex => {
+          if (ex.skipped) return;
+          const hasData = ex.workMins != null || ex.avgHr != null || (ex.isCardio && ex.setsDone > 0);
+          if (hasData) {
+            entries.push({
+              date: sess.date,
+              name: ex.name,
+              warmupMins: ex.warmupMins,
+              workMins: ex.workMins,
+              cooldownMins: ex.cooldownMins,
+              avgHr: ex.avgHr
+            });
+          }
+        });
+      });
+
+      const sel = document.getElementById('cardioExerciseFilter');
+      const prevVal = sel ? sel.value : 'all';
+      const uniqueNames = [...new Set(entries.map(e => e.name))];
+      if (sel) {
+        sel.innerHTML = `<option value="all">All Cardio (${entries.length})</option>` +
+          uniqueNames.map(n => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join('');
+        if (prevVal === 'all' || uniqueNames.includes(prevVal)) sel.value = prevVal;
+      }
+
+      const activeFilter = sel ? sel.value : 'all';
+      const filtered = (activeFilter === 'all' ? entries : entries.filter(e => e.name === activeFilter))
+        .slice()
+        .sort((a, b) => new Date(a.date) - new Date(b.date));
+
+      const body = document.getElementById('cardioProgressBody');
+      if (!filtered.length) {
+        body.innerHTML = `<div style="font-size:12.5px; color:var(--text-muted); padding:6px 0;">Log a cardio exercise with Work Minutes or Avg HR (bpm) to see your endurance &amp; heart rate progression here.</div>`;
+        return;
+      }
+
+      const workVals = filtered.map(e => e.workMins).filter(v => v != null && v > 0);
+      const hrVals = filtered.map(e => e.avgHr).filter(v => v != null && v > 0);
+      const totalWork = workVals.reduce((a, b) => a + b, 0);
+      const avgWork = workVals.length ? (totalWork / workVals.length) : null;
+      const maxWork = workVals.length ? Math.max(...workVals) : null;
+      const avgHr = hrVals.length ? Math.round(hrVals.reduce((a, b) => a + b, 0) / hrVals.length) : null;
+
+      const workDelta = workVals.length >= 2 ? (workVals[workVals.length - 1] - workVals[0]) : null;
+      const hrDelta = hrVals.length >= 2 ? (hrVals[hrVals.length - 1] - hrVals[0]) : null;
+
+      // Build clean offline SVG chart (Work mins bars + HR bpm line)
+      const chartData = filtered.slice(-10);
+      const W = 560, H = 148, padL = 28, padR = 28, padT = 18, padB = 26;
+      const innerW = W - padL - padR, innerH = H - padT - padB;
+      const maxM = Math.max(20, ...chartData.map(d => d.workMins || 0));
+      const minHR = hrVals.length ? Math.min(110, ...hrVals) - 5 : 100;
+      const maxHR = hrVals.length ? Math.max(165, ...hrVals) + 5 : 180;
+
+      const stepX = chartData.length > 1 ? innerW / (chartData.length - 1) : 0;
+      const barW = Math.min(28, Math.max(14, (innerW / Math.max(chartData.length, 1)) * 0.45));
+
+      let barsSvg = '', linePts = [], dotsSvg = '', labelsSvg = '';
+      chartData.forEach((d, idx) => {
+        const cx = chartData.length === 1 ? padL + innerW / 2 : padL + idx * stepX;
+        const dtStr = new Date(d.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+        labelsSvg += `<text x="${cx}" y="${H - 6}" text-anchor="middle" fill="#6E7482" font-size="10" font-weight="600">${dtStr}</text>`;
+
+        if (d.workMins != null && d.workMins > 0) {
+          const bh = Math.max(4, (d.workMins / maxM) * innerH);
+          const by = padT + innerH - bh;
+          barsSvg += `<rect x="${cx - barW / 2}" y="${by}" width="${barW}" height="${bh}" rx="5" fill="rgba(125,211,252,0.35)" stroke="#7DD3FC" stroke-width="1.2"/>`;
+          barsSvg += `<text x="${cx}" y="${by - 4}" text-anchor="middle" fill="#7DD3FC" font-size="10" font-weight="700">${d.workMins}m</text>`;
+        }
+        if (d.avgHr != null && d.avgHr > 0) {
+          const hy = padT + innerH - ((d.avgHr - minHR) / Math.max(1, maxHR - minHR)) * innerH;
+          linePts.push(`${cx},${hy}`);
+          dotsSvg += `<circle cx="${cx}" cy="${hy}" r="4.5" fill="#FDA4AF" stroke="#111318" stroke-width="1.5"/>`;
+          dotsSvg += `<text x="${cx}" y="${hy - 8}" text-anchor="middle" fill="#FDA4AF" font-size="10" font-weight="700">${d.avgHr}</text>`;
+        }
+      });
+
+      const lineSvg = linePts.length >= 2
+        ? `<polyline fill="none" stroke="#FDA4AF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="${linePts.join(' ')}"/>`
+        : '';
+
+      const rowsHtml = [...filtered].reverse().slice(0, 8).map(e => {
+        const dt = new Date(e.date).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+        return `
+          <div class="cp-log-row">
+            <div>
+              <div style="font-weight:700; font-size:13px;">${escapeHtml(e.name)}</div>
+              <div style="font-size:11.5px; color:var(--text-sub);">${dt}${e.warmupMins != null ? ` • Warm-up ${e.warmupMins}m` : ''}${e.cooldownMins != null ? ` • Cool-dn ${e.cooldownMins}m` : ''}</div>
+            </div>
+            <div style="display:flex; gap:6px; align-items:center;">
+              ${e.workMins != null ? `<span class="chip chip-sky num">${e.workMins}m work</span>` : ''}
+              ${e.avgHr != null ? `<span class="chip chip-rose num">♥ ${e.avgHr} bpm</span>` : ''}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      body.innerHTML = `
+        <div class="cp-kpi-grid">
+          <div class="cp-kpi">
+            <div class="cp-kpi-lbl">Total Work</div>
+            <div class="cp-kpi-val num" style="color:var(--sky);">${totalWork}m</div>
+            <div class="cp-kpi-sub num">${filtered.length} session${filtered.length === 1 ? '' : 's'}</div>
+          </div>
+          <div class="cp-kpi">
+            <div class="cp-kpi-lbl">Avg Work</div>
+            <div class="cp-kpi-val num">${avgWork != null ? avgWork.toFixed(1) + 'm' : '--'}</div>
+            <div class="cp-kpi-sub num">${workDelta != null ? (workDelta >= 0 ? '+' : '') + workDelta.toFixed(1) + 'm vs 1st' : 'Baseline'}</div>
+          </div>
+          <div class="cp-kpi">
+            <div class="cp-kpi-lbl">Avg Heart Rate</div>
+            <div class="cp-kpi-val num" style="color:var(--rose);">${avgHr != null ? avgHr + ' bpm' : '--'}</div>
+            <div class="cp-kpi-sub num">${hrDelta != null ? (hrDelta > 0 ? '+' : '') + hrDelta + ' bpm vs 1st' : 'Baseline'}</div>
+          </div>
+          <div class="cp-kpi">
+            <div class="cp-kpi-lbl">Longest Work</div>
+            <div class="cp-kpi-val num" style="color:var(--mint);">${maxWork != null ? maxWork + 'm' : '--'}</div>
+            <div class="cp-kpi-sub">Best single block</div>
+          </div>
+        </div>
+        <div class="cp-chart-wrap">
+          <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--text-sub); margin-bottom:4px;">
+            <span><span style="color:#7DD3FC;">■</span> Work (min)</span>
+            <span><span style="color:#FDA4AF;">●</span> Avg HR (bpm)</span>
+          </div>
+          <svg viewBox="0 0 ${W} ${H}" style="width:100%; height:auto; display:block;">
+            <line x1="${padL}" y1="${padT + innerH}" x2="${W - padR}" y2="${padT + innerH}" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            ${barsSvg}
+            ${lineSvg}
+            ${dotsSvg}
+            ${labelsSvg}
+          </svg>
+        </div>
+        <div>${rowsHtml}</div>
+      `;
+    }
+
+    function toggleReceipt(id) {
+      const el = document.getElementById(`rc_${id}`);
+      if (el) el.classList.toggle('open');
+    }
+
+    function deleteHistoryItem(id) {
+      state.history = state.history.filter(h => h.id !== id);
+      saveState();
+      renderHistoryTab();
+      renderFocusTab();
+      showToast('Receipt deleted');
+    }
+
+    /* =====================================================================
+       SETTINGS SHEET, BACKUP, NAVIGATION & UTILITIES
+       ===================================================================== */
+    function openSettingsSheet() {
+      document.getElementById('settingsWeekSelect').value = state.week;
+      document.getElementById('settingsImpactToggle').checked = state.impactCleared;
+      document.getElementById('settingsSlamToggle').checked = state.slamBallMode;
+      document.getElementById('settingsSoundToggle').checked = !state.muted;
+      document.getElementById('setImpactSub').textContent = state.impactCleared ? 'ON • Plyos & shuttles unlocked' : 'OFF • Zero-impact swaps active';
+      document.getElementById('setSlamSub').textContent = state.slamBallMode ? 'ON • Dead-weight slams enabled' : 'OFF • Cable / DB alternatives';
+      document.getElementById('settingsSheet').classList.add('open');
+    }
+
+    function closeSettingsSheet() {
+      document.getElementById('settingsSheet').classList.remove('open');
+    }
+
+    function onWeekChange(val) {
+      state.week = parseInt(val, 10) || 1;
+      saveState();
+      applyThemeAndHeader();
+      renderTrainTab();
+    }
+
+    function onImpactChange(checked) {
+      state.impactCleared = checked;
+      saveState();
+      applyThemeAndHeader();
+      renderTrainTab();
+      openSettingsSheet();
+    }
+
+    function onSlamChange(checked) {
+      state.slamBallMode = checked;
+      saveState();
+      renderTrainTab();
+      openSettingsSheet();
+    }
+
+    function onSoundChange(checked) {
+      state.muted = !checked;
+      saveState();
+      document.getElementById('timerMuteBtn').textContent = state.muted ? '🔇 Muted' : '🔊 Sound On';
+    }
+
+    function toggleMute() {
+      state.muted = !state.muted;
+      saveState();
+      document.getElementById('timerMuteBtn').textContent = state.muted ? '🔇 Muted' : '🔊 Sound On';
+    }
+
+    function exportBackup() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `pitch-beast-os-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('JSON backup exported');
+    }
+
+    function importBackup(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          state = parsed.sections ? mergeState(parsed) : migrateLegacy(parsed);
+          saveState();
+          initUI();
+          closeSettingsSheet();
+          showToast('Backup restored!');
+        } catch (err) {
+          showToast('Invalid JSON backup file');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    }
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tab}`));
+      document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      if (tab === 'focus') renderFocusTab();
+      if (tab === 'history') renderHistoryTab();
+      if (tab === 'checkin') renderReadinessHistory();
+    }
+
+    function applyThemeAndHeader() {
+      document.body.setAttribute('data-mode', state.activeMode);
+      const pill = document.getElementById('activeModePill');
+      if (state.activeMode === 'recovery') {
+        const pt = RECOVERY_PARTS.find(p => p.id === state.recoveryPart);
+        pill.textContent = `Recovery • ${pt ? pt.name : 'Knee'} ▾`;
+      } else if (state.activeMode === 'full') {
+        pill.textContent = `Full Program • W${state.week} ▾`;
+      } else {
+        const m = FOCUS_MODES.find(x => x.id === state.activeMode);
+        pill.textContent = `${m ? m.short : 'Focus'} ▾`;
+      }
+
+      const imp = document.getElementById('topImpactChip');
+      imp.textContent = state.impactCleared ? 'Impact ON' : 'Zero-Impact';
+      imp.classList.toggle('impact-on', state.impactCleared);
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._tm);
+      t._tm = setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+    function escapeJs(s) {
+      return String(s ?? '').replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    function initUI() {
+      const sel = document.getElementById('settingsWeekSelect');
+      sel.innerHTML = '';
+      for (let w = 1; w <= 12; w++) {
+        const o = document.createElement('option');
+        o.value = w; o.textContent = `Week ${w}`;
+        sel.appendChild(o);
+      }
+      document.getElementById('timerMuteBtn').textContent = state.muted ? '🔇 Muted' : '🔊 Sound On';
+      applyThemeAndHeader();
+      renderTrainTab();
+      renderFocusTab();
+      renderTimerPresets();
+      renderTabTimer();
+      renderReadinessHistory();
+      renderHistoryTab();
+    }
+
+    window.addEventListener('DOMContentLoaded', initUI);
+  </script>
+</body>
+</html>
