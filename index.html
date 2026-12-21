@@ -1570,9 +1570,16 @@
         </label>
       </div>
 
-      <div class="section-label" style="margin-top:16px;">Backup &amp; Restore</div>
+      <div class="section-label" style="margin-top:16px;">Linked Backup &amp; Restore (Pitch OS + Bulk OS)</div>
+      <div class="setting-row">
+        <div>
+          <div style="font-weight:700; font-size:13.5px;">Bulk OS Link</div>
+          <div id="bulkLinkSub" style="font-size:11.5px; color:var(--text-sub);">Checking shared browser storage…</div>
+        </div>
+        <span id="bulkLinkBadge" class="chip chip-tonal">--</span>
+      </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button class="btn btn-tonal btn-sm" style="flex:1;" onclick="exportBackup()">⬇ Export JSON</button>
+        <button class="btn btn-tonal btn-sm" style="flex:1;" onclick="exportBackup()">⬇ Combined JSON</button>
         <label class="btn btn-tonal btn-sm" style="flex:1; cursor:pointer;">
           ⬆ Import JSON
           <input type="file" accept=".json" style="display:none;" onchange="importBackup(event)" />
@@ -1623,6 +1630,20 @@
        ===================================================================== */
     const STORAGE_KEY = 'pitch_beast_os_v3';
     const LEGACY_KEYS = ['pitch_beast_os_v2', 'pitch_beast_os_v1'];
+    const BULK_STORAGE_KEY = 'bulk_os_v1';
+
+    function readBulkOSRaw() {
+      try {
+        const raw = localStorage.getItem(BULK_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.dailyLogs)) {
+            return { connected: true, storageKey: BULK_STORAGE_KEY, data: parsed };
+          }
+        }
+      } catch (e) {}
+      return { connected: false, storageKey: BULK_STORAGE_KEY, data: null };
+    }
 
     function createEmptySectionState(defaultSub) {
       return {
@@ -3724,8 +3745,26 @@
     }
 
     /* =====================================================================
-       SETTINGS SHEET, BACKUP, NAVIGATION & UTILITIES
+       SETTINGS SHEET, COMBINED BACKUP (PITCH OS + BULK OS), NAV & UTILS
        ===================================================================== */
+    function renderBulkLinkStatus() {
+      const b = readBulkOSRaw();
+      const sub = document.getElementById('bulkLinkSub');
+      const badge = document.getElementById('bulkLinkBadge');
+      if (!sub || !badge) return;
+      if (b.connected && b.data) {
+        const ph = ((b.data.settings && b.data.settings.activePhase) || 'bulk').toUpperCase();
+        const cnt = Array.isArray(b.data.dailyLogs) ? b.data.dailyLogs.length : 0;
+        sub.textContent = `Live synced • ${ph} mode (${cnt} days) • Combined JSON saves both`;
+        badge.className = 'chip chip-mint';
+        badge.textContent = `Live • ${ph}`;
+      } else {
+        sub.textContent = 'Open Bulk OS on this browser or import a Combined JSON';
+        badge.className = 'chip chip-tonal';
+        badge.textContent = 'Offline';
+      }
+    }
+
     function openSettingsSheet() {
       document.getElementById('settingsWeekSelect').value = state.week;
       document.getElementById('settingsImpactToggle').checked = state.impactCleared;
@@ -3733,6 +3772,7 @@
       document.getElementById('settingsSoundToggle').checked = !state.muted;
       document.getElementById('setImpactSub').textContent = state.impactCleared ? 'ON • Plyos & shuttles unlocked' : 'OFF • Zero-impact swaps active';
       document.getElementById('setSlamSub').textContent = state.slamBallMode ? 'ON • Dead-weight slams enabled' : 'OFF • Cable / DB alternatives';
+      renderBulkLinkStatus();
       document.getElementById('settingsSheet').classList.add('open');
     }
 
@@ -3775,14 +3815,28 @@
     }
 
     function exportBackup() {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const bulkFound = readBulkOSRaw();
+      const payload = {
+        ...state,
+        linkedApps: {
+          schemaVersion: 1,
+          exportedFrom: 'pitch_os',
+          exportedAt: new Date().toISOString(),
+          bulkOS: bulkFound.connected ? {
+            storageKey: bulkFound.storageKey,
+            dailyCount: Array.isArray(bulkFound.data.dailyLogs) ? bulkFound.data.dailyLogs.length : 0,
+            data: bulkFound.data
+          } : null
+        }
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `pitch-beast-os-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.download = `pitch-os-combined-backup-${new Date().toISOString().slice(0, 10)}.json`;
       a.click();
       URL.revokeObjectURL(url);
-      showToast('JSON backup exported');
+      showToast(bulkFound.connected ? 'Combined Backup exported (Pitch OS + Bulk OS)' : 'Pitch OS JSON backup exported');
     }
 
     function importBackup(e) {
@@ -3792,11 +3846,42 @@
       reader.onload = ev => {
         try {
           const parsed = JSON.parse(ev.target.result);
-          state = parsed.sections ? mergeState(parsed) : migrateLegacy(parsed);
+          // Case A: Bulk OS combined backup imported into Pitch OS
+          if (Array.isArray(parsed.dailyLogs)) {
+            const bulkCopy = { ...parsed };
+            delete bulkCopy.linkedApps;
+            localStorage.setItem(BULK_STORAGE_KEY, JSON.stringify(bulkCopy));
+            const linkedPitch = parsed.linkedApps && parsed.linkedApps.pitchOS && parsed.linkedApps.pitchOS.data;
+            let pitchRestored = false;
+            if (linkedPitch && typeof linkedPitch === 'object') {
+              state = linkedPitch.sections ? mergeState(linkedPitch) : migrateLegacy(linkedPitch);
+              saveState();
+              pitchRestored = true;
+            }
+            initUI();
+            renderBulkLinkStatus();
+            closeSettingsSheet();
+            showToast(pitchRestored ? 'Restored Pitch OS + Bulk OS!' : 'Synced Bulk OS data to shared storage');
+            return;
+          }
+
+          // Case B: Pitch OS backup (standard or combined with Bulk OS)
+          const pitchClean = { ...parsed };
+          const linkedBulk = parsed.linkedApps && parsed.linkedApps.bulkOS && parsed.linkedApps.bulkOS.data;
+          delete pitchClean.linkedApps;
+          state = pitchClean.sections ? mergeState(pitchClean) : migrateLegacy(pitchClean);
           saveState();
+          let bulkRestored = false;
+          if (linkedBulk && Array.isArray(linkedBulk.dailyLogs)) {
+            try {
+              localStorage.setItem(parsed.linkedApps.bulkOS.storageKey || BULK_STORAGE_KEY, JSON.stringify(linkedBulk));
+              bulkRestored = true;
+            } catch (err) {}
+          }
           initUI();
+          renderBulkLinkStatus();
           closeSettingsSheet();
-          showToast('Backup restored!');
+          showToast(bulkRestored ? 'Restored Pitch OS + Bulk OS!' : 'Pitch OS backup restored!');
         } catch (err) {
           showToast('Invalid JSON backup file');
         }
@@ -3863,9 +3948,17 @@
       renderTabTimer();
       renderReadinessHistory();
       renderHistoryTab();
+      renderBulkLinkStatus();
     }
 
     window.addEventListener('DOMContentLoaded', initUI);
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === STORAGE_KEY) { state = loadState(); initUI(); }
+      if (ev.key === BULK_STORAGE_KEY) renderBulkLinkStatus();
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') renderBulkLinkStatus();
+    });
   </script>
 </body>
 </html>
